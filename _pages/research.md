@@ -15,7 +15,7 @@ My research spans cancer biology, microbial genomics, biotechnology and public h
 
 Supervisors: Prof. Dr. Fatih Özoğul and Dr. Mediha Gürel.
 
-The computational phase investigates RNA methylation, gene regulation, acquired drug resistance and antiviral-like immune signaling. The planned approach includes independent resistance datasets, differential expression, METTL3/m6A-associated evidence and viral-mimicry pathway analysis. Targeted experimental validation is conditional on funding and resources.
+The computational phase investigates RNA methylation, gene regulation, acquired drug resistance and antiviral-like immune signaling. The planned approach includes independent resistance datasets, differential expression, METTL3/m6A-associated evidence and viral-mimicry pathway analysis. Targeted experimental validation is conditional on funding and resources. Ongoing thesis; no publication DOI yet. [Primary resistance dataset GSE193957](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193957).
 
 ## Multi-cohort glioma transcriptomics and biomarker discovery
 
@@ -23,13 +23,15 @@ The computational phase investigates RNA methylation, gene regulation, acquired 
 
 Developing reproducible workflows using TCGA/UCSC Xena, CGGA and GEO datasets for biomarker exploration, cross-cohort validation, feature ranking and biological interpretation.
 
+[Project repository](https://github.com/mkromah/gbm-multisource-biomarker-project)
+
 ## Genomic prediction of meropenem resistance in Klebsiella pneumoniae
 
 **MSc research project · November 2025**
 
 Developed a Random Forest pipeline using public NCBI and BV-BRC genomic data. Five-fold cross-validation yielded mean F1 = 0.955 (SD 0.007). SHAP was used to investigate influential genomic features. These are internal evaluation results, not evidence of clinical deployment.
 
-See [Conferences](/conferences/) for the award-winning poster and accepted abstract.
+[Code, results and figures](https://github.com/mkromah/klebsiella-meropenem-amr-prediction) · [Congress abstracts](/abstracts/)
 
 ## Comparative genomics of histamine-producing Photobacterium
 
@@ -39,7 +41,7 @@ Investigating the distribution, evolutionary history and synteny of hdc and hdc2
 
 ## Marine microbiomes and antibiotic biosynthetic pathways
 
-Public deep-sea microbiome data and metagenomic mining for potential antibiotic biosynthetic pathways. Poster presented in 2025.
+Public deep-sea microbiome data and metagenomic mining for potential antibiotic biosynthetic pathways. Poster presented in 2025. [Original abstract and proceedings extract](https://doi.org/10.13140/RG.2.2.17814.61765).
 
 ## Ecological and environmental research
 
@@ -47,6 +49,6 @@ Undergraduate research at the Centre for Functional Ecology, University of Coimb
 
 ## Public health genomics
 
-My published scientific writing explores multi-species genomic resources for disease surveillance, sustainable development and natural heritage protection in Liberia.
+My published scientific writing explores multi-species genomic resources for disease surveillance, sustainable development and natural heritage protection in Liberia. [Published journal article](https://journals.imist.ma/index.php/afrigenomics/article/view/5379).
 
 See [Publications](/publications/), [Projects](/projects/) and [Experience](/experience/) for related work.
