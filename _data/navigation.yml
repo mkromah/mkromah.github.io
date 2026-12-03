@@ -1,10 +1,6 @@
 main:
   - title: "About"
     url: /
-  - title: "Education"
-    url: /education/
-  - title: "Experience"
-    url: /experience/
   - title: "Research"
     url: /research/
   - title: "Publications"
@@ -13,12 +9,16 @@ main:
     url: /conferences/
   - title: "Abstracts"
     url: /abstracts/
-  - title: "Projects"
-    url: /projects/
-  - title: "Training"
-    url: /training/
   - title: "Awards"
     url: /achievements/
+  - title: "Training"
+    url: /training/
+  - title: "Education"
+    url: /education/
+  - title: "Experience"
+    url: /experience/
+  - title: "Projects"
+    url: /projects/
   - title: "Leadership"
     url: /outreach/
   - title: "Skills"
