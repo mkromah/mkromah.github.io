@@ -60,3 +60,17 @@ Portugal · During Erasmus exchange.
 Organized language exchange activities, welcomed participants and supported intercultural communication.
 
 See [Conferences](/conferences/) for scientific event contributions.
+
+## Additional volunteering, ambassador roles and memberships
+
+Selected activities recorded on my [LinkedIn profile](https://www.linkedin.com/in/mkromah/):
+
+- United Nations Volunteers — volunteer (since 2021, as listed).
+- International Society for Infectious Diseases — volunteer (since 2019, as listed) and member.
+- Türk Kızılayı (Turkish Red Crescent) — community volunteer (since 2021, as listed).
+- Theirworld — ambassador, June 2020–January 2023.
+- Global Peace Chain — ambassador, April 2019–January 2021.
+- European Solidarity Corps for Youth (ESC4Y) — volunteer, August 2022.
+- Green Crescent — student volunteer (since 2022, as listed).
+- Turkish American Association — English language teaching (listed from May 2023).
+- EIT Health Innovation Community, Erasmus Students Network, American Society for Microbiology (student membership), African Students Association of Adana and Liberian Students Association of Türkiye — membership affiliations listed on LinkedIn.
