@@ -10,12 +10,12 @@ author_profile: true
 ### Clinical whole-genome sequencing: CFTR variant analysis
 HackBio training project · April 2025
 
-Sequencing quality control, BWA/SAMtools-based processing, variant annotation with ClinVar, and structured interpretation of a cystic fibrosis training case. This was an educational case study, not clinical diagnosis.
+Sequencing quality control, BWA/SAMtools-based processing, variant annotation with ClinVar, and structured interpretation of a cystic fibrosis training case. This was an educational case study, not clinical diagnosis. [HackBio project repository](https://github.com/mkromah/HackBio-Bioinformatics-Intership).
 
 ### Staphylococcus aureus RNA-seq in periprosthetic joint infections
 HackBio project · March 2025
 
-A differential expression workflow using FastQC, fastp, HISAT2, feature quantification, DESeq2 and GO/KEGG pathway analysis.
+A differential expression workflow using FastQC, fastp, HISAT2, feature quantification, DESeq2 and GO/KEGG pathway analysis. [HackBio project repository](https://github.com/mkromah/HackBio-Bioinformatics-Intership).
 
 ### HackBio BioCoding and data visualization
 2025 onward · Project-based learning in sequence processing, Python/R programming, genomic data visualization and reproducible documentation.
@@ -23,7 +23,7 @@ A differential expression workflow using FastQC, fastp, HISAT2, feature quantifi
 ### AIcrowd MosquitoAlert species classification
 June–October 2023 · Independent challenge
 
-Computer vision and machine learning for mosquito detection and species classification, with potential applications in vector surveillance.
+Computer vision and machine learning for mosquito detection and species classification, with potential applications in vector surveillance. [Code repository](https://github.com/mkromah/AICrowd-Mosquito).
 
 For my glioblastoma, AMR and microbial genomics projects, see [Research](/research/).
 
