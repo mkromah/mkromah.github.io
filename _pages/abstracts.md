@@ -1,15 +1,17 @@
 ---
 layout: single
-title: "Congress Abstracts & Proceedings"
+title: "Abstracts & Proceedings"
 permalink: /abstracts/
 author_profile: true
 ---
 
-This page lists congress abstracts, proceedings, posters and oral presentations separately from journal publications. Abstract summaries below are paraphrased; the linked records provide the original text.
+This page lists congress proceedings, conference abstracts and submitted scientific abstracts separately from journal publications. Abstract summaries below are paraphrased; the linked records provide the original text.
 
-## 2026 — ACUGEN 5th Life Sciences Congress
+## Congress abstracts and proceedings
 
-### Machine Learning-Based Genomic Prediction and SHAP Interpretation of Meropenem Resistance in *Klebsiella pneumoniae*
+### 2026 — ACUGEN 5th Life Sciences Congress
+
+#### Machine Learning-Based Genomic Prediction and SHAP Interpretation of Meropenem Resistance in *Klebsiella pneumoniae*
 
 **Authors:** Musa Al Hassan Kromah and collaborators Ibrahim Bah, Deren Aslan and Nursena Yıldız (co-authors acknowledged in the public presentation announcement; author order not established here).
 
@@ -21,9 +23,9 @@ This page lists congress abstracts, proceedings, posters and oral presentations 
 
 The original ACUGEN abstract book entry and DOI are not yet available in this portfolio; the summary is based on the research repository and is not the verbatim submitted abstract.
 
-## 2025 — 2nd International Congress on Biotech Solutions for Sustainability
+### 2025 — 2nd International Congress on Biotech Solutions for Sustainability
 
-### Metagenomic Mining of Marine Microbiomes for Novel Antibiotic Biosynthetic Pathways: A Bioinformatics Pipeline Using Public Deep-Sea Data
+#### Metagenomic Mining of Marine Microbiomes for Novel Antibiotic Biosynthetic Pathways: A Bioinformatics Pipeline Using Public Deep-Sea Data
 
 **Authors:** Musa Al Hassan Kromah, Selsabil Bouabdallah, Hikmet Yeter Çoğun.
 
@@ -33,9 +35,9 @@ The original ACUGEN abstract book entry and DOI are not yet available in this po
 
 [Read the original abstract and download the proceedings extract](https://doi.org/10.13140/RG.2.2.17814.61765) · [ResearchGate full text](https://www.researchgate.net/publication/399358728_METAGENOMIC_MINING_OF_MARINE_MICROBIOMES_FOR_NOVEL_ANTIBIOTIC_BIOSYNTHETIC_PATHWAYS_A_BIOINFORMATICS_PIPELINE_USING_PUBLIC_DEEP-SEA_DATA) · [Official congress record](https://www.biotech4sus.org/previous/2025)
 
-## 2023 — 7th International Students Science Congress (ISSC)
+### 2023 — 7th International Students Science Congress (ISSC)
 
-### The Evolutionary Biology of Infectious Diseases
+#### The Evolutionary Biology of Infectious Diseases
 
 **Author:** Musa Al Hassan Kromah.
 
@@ -45,12 +47,14 @@ The original ACUGEN abstract book entry and DOI are not yet available in this po
 
 [Original conference paper on ResearchGate](https://www.researchgate.net/publication/376522130_The_Evolutionary_Biology_of_Infectious_Diseases) · [DOI](https://doi.org/10.13140/RG.2.2.15003.23840) · [Official abstract book](https://sciencecon.org/7-issc-2023-abstract-book/) · [Presentation slides](https://www.researchgate.net/publication/371069703_The_Evolutionary_Biology_of_Infectious_Diseases)
 
-## Accepted abstracts and submissions
+## Conference abstracts — accepted
 
 ### Wellcome Connecting Science — Antimicrobial Resistance: Genomes, Big Data and Emerging Technologies
 23–25 March 2026. Accepted poster on genomic prediction and SHAP interpretation of meropenem resistance in *K. pneumoniae*. [Research repository](https://github.com/mkromah/klebsiella-meropenem-amr-prediction). Acceptance is recorded separately from actual attendance; no proceedings DOI confirmed.
 
+## Other scientific abstract submissions
+
 ### HIBIT 2026
 Abstract submitted on meropenem resistance prediction; acceptance, presentation and publication status not confirmed. [Related research](https://github.com/mkromah/klebsiella-meropenem-amr-prediction).
 
-[Conference attendance and participation](/conferences/) · [Journal publications and scientific writing](/publications/)
+[Scientific congresses](/congresses/) · [Conference attendance and participation](/conferences/) · [Summits](/summits/) · [Journal publications and scientific writing](/publications/)
