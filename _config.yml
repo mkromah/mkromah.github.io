@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title : "M. A. H. Kromah"
 title_separator          : "-"
 name : &name "Musa Al Hassan Kromah"
-description : &description "Academic portfolio | Biotechnology, Bioinformatics, Genomics and Public Health"
+description : &description "Biology, molecular biotechnology, cancer research and genomics | Experimental and computational approaches"
 url : "https://mkromah.github.io"
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,7 +26,7 @@ author:
   avatar : "https://github.com/mkromah.png"
   name : "M. A. H. Kromah"
   pronouns         : # example: "she/her"  
-  bio : "MSc Biotechnology Researcher | Bioinformatics, Genomics and Computational Biology"
+  bio : "Biologist | MSc Biotechnology | Molecular Biology, Cancer Research & Genomics"
   location : "Adana, Türkiye"
   employer : "Çukurova University"
   uri              : # URL
