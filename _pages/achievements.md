@@ -7,7 +7,7 @@ author_profile: true
 
 ## Scientific awards
 
-- **Third place — Best Poster Presentation**, ACUGEN 5th Life Sciences Congress, Acıbadem University, Istanbul, 18–19 April. Awarded for research on genomic prediction and SHAP interpretation of meropenem resistance in *Klebsiella pneumoniae*.
+- **Third place — Best Poster Presentation**, ACUGEN 5th Life Sciences Congress, Acıbadem University, Istanbul, 18–19 April 2026. Awarded for research on genomic prediction and SHAP interpretation of meropenem resistance in *Klebsiella pneumoniae*.
 
 ## Scholarships and mobility grants
 
