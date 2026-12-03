@@ -8,9 +8,9 @@ author_profile: true
 ## Graduate Researcher — Biotechnology Research and Application Center, Çukurova University
 October 2025–present · Adana, Türkiye
 
-Computational biotechnology research, genomic and transcriptomic data processing, statistical analysis, visualization, scientific reporting and reproducible workflow documentation.
+Interdisciplinary biotechnology research, with experience in genomic and transcriptomic data analysis, biological interpretation, scientific reporting and reproducible research workflows.
 
-## HackBio — Bioinformatics internships
+## HackBio — Complementary bioinformatics training and internships
 February 2025 onward · Remote; separate cohorts
 
 BioCoding, NGS data analysis and data visualization. Project-based training in Python, R, Bash, sequencing quality control, alignment, transcriptomics, variant interpretation and functional annotation.
@@ -18,7 +18,7 @@ BioCoding, NGS data analysis and data visualization. Project-based training in P
 ## Research Assistant Intern — Health Sciences Experimental Application and Research Center, Çukurova University
 February–October 2025 · Adana, Türkiye
 
-Supported research data organization, statistical analyses in R, laboratory records and manuscript preparation.
+Supported experimental research activities, laboratory record keeping, research data organization, statistical analyses in R and manuscript preparation.
 
 ## Bioinformatics Research Intern — BioNome
 August–October 2024 · Remote, India
