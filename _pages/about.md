@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am Musa Al Hassan Kromah, a Liberian biologist and MSc researcher in Interdisciplinary Biotechnology at Çukurova University, Türkiye. My work brings together molecular biotechnology, bioinformatics, computational genomics and public health.
+I am Musa Al Hassan Kromah (M. A. H. Kromah), a Liberian biologist and MSc researcher in Interdisciplinary Biotechnology at Çukurova University, Türkiye. My work brings together molecular biotechnology, bioinformatics, computational genomics and public health.
 
 I hold a BSc in Biology from Çukurova University and have studied through international exchange programs at the University of Coimbra in Portugal and Justus Liebig University Giessen in Germany. My research experience includes cancer genomics, antimicrobial resistance, microbial comparative genomics, transcriptomics and environmental biology.
 
@@ -22,7 +22,8 @@ Beyond research, I am committed to scientific education, public health awareness
 - [Research and professional experience](/experience/) — research centers and internships.
 - [Research](/research/) — thesis and independent scientific investigations.
 - [Publications and scientific writing](/publications/) — journal article, abstracts and reports.
-- [Conferences](/conferences/) — presentations, attendance and accepted abstracts.
+- [Congress abstracts and proceedings](/abstracts/) — original scientific abstracts, DOIs and presentation materials.
+- [Conferences and congresses](/conferences/) — presentations, attendance and accepted abstracts.
 - [Projects and hackathons](/projects/) — computational biology, open science and innovation.
 - [Certifications and training](/training/) — courses, summer schools and professional development.
 - [Awards and achievements](/achievements/) — recognition and milestones.
@@ -32,4 +33,4 @@ Beyond research, I am committed to scientific education, public health awareness
 
 I welcome opportunities for research collaboration, interdisciplinary learning and scientific exchange.
 
-[GitHub profile](https://github.com/mkromah)
+[GitHub](https://github.com/mkromah) · [LinkedIn](https://www.linkedin.com/in/mkromah/) · [ResearchGate](https://www.researchgate.net/profile/Musa-Kromah-2)
