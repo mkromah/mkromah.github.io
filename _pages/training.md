@@ -27,13 +27,13 @@ author_profile: true
 - Wellcome Connecting Science — Interpreting Genomic Variation: Overcoming Challenges in Diverse Populations (August).
 - Johns Hopkins University / Coursera — Python for Genomic Data Science (July).
 - Wellcome Sanger Institute & Springpod — Genomics, Science and Data Careers (July).
-- Coursera — Access Bioinformatics Databases with Biopython (June).
-- IBM — Machine Learning Introduction for Everyone (June).
+- Coursera — Access Bioinformatics Databases with Biopython (June). [Credential](https://www.coursera.org/verify/MNSJF8NOSVAW).
+- IBM — Machine Learning Introduction for Everyone (June). [Credential](https://www.coursera.org/verify/J8VJSKVBMDDS).
 
 ## 2024
 
 - LinkedIn Learning — Python for Non-Programmers (November).
-- University of Manchester / Coursera — Industrial Biotechnology (July).
+- University of Manchester / Coursera — Industrial Biotechnology (July). [Credential](https://www.coursera.org/verify/R8VGKXHKBR2A).
 - Coursera Project Network — Introduction to Data Analysis Using Excel (June).
 
 ## 2023 — global health and professional development
