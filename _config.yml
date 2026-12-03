@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title : "Musa Al Hassan Kromah"
+title : "M. A. H. Kromah"
 title_separator          : "-"
 name : &name "Musa Al Hassan Kromah"
 description : &description "Academic portfolio | Biotechnology, Bioinformatics, Genomics and Public Health"
@@ -24,7 +24,7 @@ repository : "mkromah/mkromah.github.io"
 author:
   # Biographic information
   avatar : "https://github.com/mkromah.png"
-  name : "Musa Al Hassan Kromah"
+  name : "M. A. H. Kromah"
   pronouns         : # example: "she/her"  
   bio : "MSc Biotechnology Researcher | Bioinformatics, Genomics and Computational Biology"
   location : "Adana, Türkiye"
@@ -42,7 +42,7 @@ author:
   semantic         : # URL
   ssrn             : # URL
   pubmed : ""
-  researchgate     : # URL
+  researchgate : "https://www.researchgate.net/profile/Musa-Kromah-2"
   scopus           : # URL
   zotero           : # URL
 
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin : "mkromah"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
