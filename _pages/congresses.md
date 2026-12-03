@@ -16,7 +16,7 @@ Acıbadem University, Istanbul, Türkiye · Poster presenter
 
 **Award:** Third place, Best Poster Presentation (team award).
 
-[Congress website](https://www.acibadem.edu.tr/en/events/5th-life-sciences-congress) · [Research repository](https://github.com/mkromah/klebsiella-meropenem-amr-prediction) · [Abstract summary](/abstracts/#2026--acugen-5th-life-sciences-congress)
+[Congress website](https://www.acibadem.edu.tr/en/events/5th-life-sciences-congress) · [Research repository](https://github.com/mkromah/klebsiella-meropenem-amr-prediction) · [Abstract summary](/abstracts/)
 
 ### 2nd International Congress on Biotech Solutions for Sustainability — 21–24 October 2025 · Gebze Technical University, Kocaeli, Türkiye
 Blue Biotechnology section · Poster presenter
