@@ -37,7 +37,7 @@ Developed a Random Forest pipeline using public NCBI and BV-BRC genomic data. Fi
 
 **Independent food-safety genomics research · 2026**
 
-Investigating the distribution, evolutionary history and synteny of hdc and hdc2 histidine decarboxylase gene clusters across public genomes. Analyses include comparative genomics, ANI, phylogenomics and gene-tree/species-tree comparisons. Scientific reporting is in preparation.
+Investigating the distribution, evolutionary history and synteny of hdc and hdc2 histidine decarboxylase gene clusters across public genomes. Analyses include comparative genomics, ANI, phylogenomics and gene-tree/species-tree comparisons. Scientific reporting is in preparation. [Code, analysis and results](https://github.com/mkromah/photobacterium-hdc-genomics).
 
 ## Marine microbiomes and antibiotic biosynthetic pathways
 
