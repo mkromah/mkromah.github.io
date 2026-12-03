@@ -1,0 +1,56 @@
+---
+layout: single
+title: "Congress Abstracts & Proceedings"
+permalink: /abstracts/
+author_profile: true
+---
+
+This page lists congress abstracts, proceedings, posters and oral presentations separately from journal publications. Abstract summaries below are paraphrased; the linked records provide the original text.
+
+## 2026 — ACUGEN 5th Life Sciences Congress
+
+### Machine Learning-Based Genomic Prediction and SHAP Interpretation of Meropenem Resistance in *Klebsiella pneumoniae*
+
+**Authors:** Musa Al Hassan Kromah and collaborators Ibrahim Bah, Deren Aslan and Nursena Yıldız (co-authors acknowledged in the public presentation announcement; author order not established here).
+
+**Congress:** Acıbadem University, Istanbul, Türkiye, 18–19 April 2026. Poster presentation; **third place, Best Poster Presentation (team award).**
+
+**Research summary:** Public genomic and antimicrobial resistance records from NCBI and BV-BRC were used to build a Random Forest prediction workflow. Five-fold cross-validation gave a mean F1 of 0.955 (SD 0.007). SHAP analysis identified influential resistance-associated genomic features, including blaKPC-2, blaOXA-1 and aac(6’)-Ib-cr5. The work illustrates interpretable genomic prediction for AMR research; model evaluation was internal.
+
+[Research repository and results](https://github.com/mkromah/klebsiella-meropenem-amr-prediction) · [Official congress website](https://www.acibadem.edu.tr/en/events/5th-life-sciences-congress)
+
+The original ACUGEN abstract book entry and DOI are not yet available in this portfolio; the summary is based on the research repository and is not the verbatim submitted abstract.
+
+## 2025 — 2nd International Congress on Biotech Solutions for Sustainability
+
+### Metagenomic Mining of Marine Microbiomes for Novel Antibiotic Biosynthetic Pathways: A Bioinformatics Pipeline Using Public Deep-Sea Data
+
+**Authors:** Musa Al Hassan Kromah, Selsabil Bouabdallah, Hikmet Yeter Çoğun.
+
+**Congress:** 21–24 October 2025, Gebze Technical University, Kocaeli, Türkiye. Blue Biotechnology section, poster presentation. Congress abstract book, p. 118 (PP59 in the published abstract). ResearchGate deposit: January 2026.
+
+**Abstract summary:** The study investigated antibiotic-related biosynthetic gene clusters in the marine actinobacterium *Salinispora tropica* CNB-440. The reference genome was analyzed with antiSMASH 7.0, Python and MIBiG comparisons. Nineteen clusters were identified, including nonribosomal peptide synthetases and type I polyketide synthases. Several showed limited similarity to characterized clusters, indicating potential leads for further natural product research. Experimental validation would be needed to establish activity.
+
+[Read the original abstract and download the proceedings extract](https://doi.org/10.13140/RG.2.2.17814.61765) · [ResearchGate full text](https://www.researchgate.net/publication/399358728_METAGENOMIC_MINING_OF_MARINE_MICROBIOMES_FOR_NOVEL_ANTIBIOTIC_BIOSYNTHETIC_PATHWAYS_A_BIOINFORMATICS_PIPELINE_USING_PUBLIC_DEEP-SEA_DATA) · [Official congress record](https://www.biotech4sus.org/previous/2025)
+
+## 2023 — 7th International Students Science Congress (ISSC)
+
+### The Evolutionary Biology of Infectious Diseases
+
+**Author:** Musa Al Hassan Kromah.
+
+**Congress:** 12–13 May 2023, İzmir, Türkiye. Oral presentation, Biology discipline. Congress abstract book, p. 16; presentation code BI2301.
+
+**Abstract summary:** This literature-based study examined pathogen evolution, host–pathogen coevolution and mechanisms shaping infectious disease emergence. It considered immune selection, demographic and ecological conditions, antigenic variation, genetic diversity and horizontal gene transfer. The work connects evolutionary mechanisms to disease surveillance and public health control strategies.
+
+[Original conference paper on ResearchGate](https://www.researchgate.net/publication/376522130_The_Evolutionary_Biology_of_Infectious_Diseases) · [DOI](https://doi.org/10.13140/RG.2.2.15003.23840) · [Official abstract book](https://sciencecon.org/7-issc-2023-abstract-book/) · [Presentation slides](https://www.researchgate.net/publication/371069703_The_Evolutionary_Biology_of_Infectious_Diseases)
+
+## Accepted abstracts and submissions
+
+### Wellcome Connecting Science — Antimicrobial Resistance: Genomes, Big Data and Emerging Technologies
+23–25 March 2026. Accepted poster on genomic prediction and SHAP interpretation of meropenem resistance in *K. pneumoniae*. [Research repository](https://github.com/mkromah/klebsiella-meropenem-amr-prediction). Acceptance is recorded separately from actual attendance; no proceedings DOI confirmed.
+
+### HIBIT 2026
+Abstract submitted on meropenem resistance prediction; acceptance, presentation and publication status not confirmed. [Related research](https://github.com/mkromah/klebsiella-meropenem-amr-prediction).
+
+[Conference attendance and participation](/conferences/) · [Journal publications and scientific writing](/publications/)
