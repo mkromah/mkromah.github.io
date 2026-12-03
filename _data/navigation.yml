@@ -1,13 +1,25 @@
 main:
   - title: "About"
     url: /
+  - title: "Education"
+    url: /education/
+  - title: "Experience"
+    url: /experience/
   - title: "Research"
     url: /research/
+  - title: "Publications"
+    url: /publications/
+  - title: "Conferences"
+    url: /conferences/
   - title: "Projects"
     url: /projects/
+  - title: "Training"
+    url: /training/
+  - title: "Awards"
+    url: /achievements/
+  - title: "Leadership"
+    url: /outreach/
+  - title: "Skills"
+    url: /skills/
   - title: "CV"
     url: /cv/
-  - title: "Achievements"
-    url: /achievements/
-  - title: "Outreach"
-    url: /outreach/
