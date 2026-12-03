@@ -9,8 +9,10 @@ main:
     url: /research/
   - title: "Publications"
     url: /publications/
-  - title: "Conferences"
+  - title: "Congresses"
     url: /conferences/
+  - title: "Abstracts"
+    url: /abstracts/
   - title: "Projects"
     url: /projects/
   - title: "Training"
