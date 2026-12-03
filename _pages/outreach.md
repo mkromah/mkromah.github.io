@@ -59,7 +59,7 @@ Portugal · During Erasmus exchange.
 
 Organized language exchange activities, welcomed participants and supported intercultural communication.
 
-See [Conferences](/conferences/) for scientific event contributions.
+See [Summits](/summits/) for public health forums, [Congresses](/congresses/) for congress presentations and [Conferences](/conferences/) for conference participation.
 
 ## Additional volunteering, ambassador roles and memberships
 
