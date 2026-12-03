@@ -1,27 +1,31 @@
 main:
   - title: "About"
     url: /
-  - title: "Research"
-    url: /research/
-  - title: "Publications"
-    url: /publications/
-  - title: "Congresses"
-    url: /conferences/
-  - title: "Abstracts"
-    url: /abstracts/
-  - title: "Awards"
-    url: /achievements/
-  - title: "Training"
-    url: /training/
   - title: "Education"
     url: /education/
+  - title: "Research"
+    url: /research/
   - title: "Experience"
     url: /experience/
-  - title: "Projects"
-    url: /projects/
-  - title: "Leadership"
-    url: /outreach/
   - title: "Skills"
     url: /skills/
+  - title: "Publications"
+    url: /publications/
+  - title: "Abstracts"
+    url: /abstracts/
+  - title: "Congresses"
+    url: /congresses/
+  - title: "Conferences"
+    url: /conferences/
+  - title: "Summits"
+    url: /summits/
+  - title: "Projects"
+    url: /projects/
+  - title: "Training"
+    url: /training/
+  - title: "Awards"
+    url: /achievements/
+  - title: "Leadership"
+    url: /outreach/
   - title: "CV"
     url: /cv/
