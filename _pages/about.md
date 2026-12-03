@@ -1,29 +1,35 @@
 ---
-permalink: /
+layout: single
 title: "About Me"
+permalink: /
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am an MSc student in Interdisciplinary Biotechnology at Çukurova University, Türkiye, with interests in bioinformatics, computational biology, genomics and public health. My research combines biological data analysis with computational approaches to understanding disease and antimicrobial resistance.
+I am Musa Al Hassan Kromah, a Liberian biologist and MSc researcher in Interdisciplinary Biotechnology at Çukurova University, Türkiye. My work brings together molecular biotechnology, bioinformatics, computational genomics and public health.
 
-## Research interests
+I hold a BSc in Biology from Çukurova University and have studied through international exchange programs at the University of Coimbra in Portugal and Justus Liebig University Giessen in Germany. My research experience includes cancer genomics, antimicrobial resistance, microbial comparative genomics, transcriptomics and environmental biology.
 
-- Cancer genomics, epitranscriptomics and multi-omics
-- Antimicrobial resistance and microbial genomics
-- Machine learning and explainable AI in biology
-- Public health genomics and open science
+My current master's thesis investigates METTL3-associated viral mimicry in acquired temozolomide-resistant glioblastoma. I am interested in combining computational analysis with molecular and cellular approaches to biological research.
 
-## Current research
+Beyond research, I am committed to scientific education, public health awareness and capacity building. I founded BioHelixNode Research Laboratory and the Public Health Foundation of Liberia, and contribute to student communities, peer learning and academic service.
 
-My master's thesis investigates METTL3-inhibition-associated viral-mimicry signatures in acquired temozolomide-resistant glioblastoma through computational multi-omics analysis and planned targeted experimental validation, subject to funding.
+## Explore my academic portfolio
 
-## Selected highlights
+- [Education and academic mobility](/education/) — degrees, exchanges and languages.
+- [Research and professional experience](/experience/) — research centers and internships.
+- [Research](/research/) — thesis and independent scientific investigations.
+- [Publications and scientific writing](/publications/) — journal article, abstracts and reports.
+- [Conferences](/conferences/) — presentations, attendance and accepted abstracts.
+- [Projects and hackathons](/projects/) — computational biology, open science and innovation.
+- [Certifications and training](/training/) — courses, summer schools and professional development.
+- [Awards and achievements](/achievements/) — recognition and milestones.
+- [Leadership and outreach](/outreach/) — scientific communities and public health initiatives.
+- [Technical skills](/skills/) — computational and laboratory methods.
+- [Academic CV](/cv/) — concise overview.
 
-- Third place, Best Poster Presentation, ACUGEN 5th Life Sciences Congress (2026).
-- Founder of BioHelixNode Research Laboratory and the Public Health Foundation of Liberia.
-- Volunteer peer reviewer, Journal of Public Health in Africa.
+I welcome opportunities for research collaboration, interdisciplinary learning and scientific exchange.
 
-Explore my [research](/research/), [projects](/projects/) and [academic CV](/cv/). I welcome opportunities for research collaboration and interdisciplinary learning.
+[GitHub profile](https://github.com/mkromah)
