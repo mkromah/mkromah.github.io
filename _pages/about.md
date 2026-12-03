@@ -8,29 +8,50 @@ redirect_from:
   - /about.html
 ---
 
-I am Musa Al Hassan Kromah (M. A. H. Kromah), a Liberian biologist and MSc researcher in Interdisciplinary Biotechnology at Çukurova University, Türkiye. My work brings together molecular biotechnology, bioinformatics, computational genomics and public health.
+I am Musa Al Hassan Kromah (M. A. H. Kromah), a biologist and MSc student in Interdisciplinary Biotechnology at Çukurova University, Türkiye. I am interested in understanding the molecular and cellular mechanisms of disease, particularly in cancer, and how genetic and environmental factors influence biological systems.
 
-I hold a BSc in Biology from Çukurova University and have studied through international exchange programs at the University of Coimbra in Portugal and Justus Liebig University Giessen in Germany. My research experience includes cancer genomics, antimicrobial resistance, microbial comparative genomics, transcriptomics and environmental biology.
+I hold a BSc in Biology from Çukurova University and have studied through international exchange programs at the University of Coimbra in Portugal and Justus Liebig University Giessen in Germany. My research experience spans molecular biotechnology, cancer genomics, microbial genomics, antimicrobial resistance and environmental biology.
 
-My current master's thesis investigates METTL3-associated viral mimicry in acquired temozolomide-resistant glioblastoma. I am interested in combining computational analysis with molecular and cellular approaches to biological research.
+My current master's thesis investigates RNA methylation, viral-mimicry signaling and acquired temozolomide resistance in glioblastoma. I am particularly interested in research that combines molecular and cellular experiments with genomics and computational analysis.
 
-Beyond research, I am committed to scientific education, public health awareness and capacity building. I founded BioHelixNode Research Laboratory and the Public Health Foundation of Liberia, and contribute to student communities, peer learning and academic service.
+My training includes a foundation in molecular and microbiological laboratory methods, alongside practical experience analyzing genomic and transcriptomic data. I use bioinformatics as a complementary research tool to investigate biological questions, interpret experimental findings and identify hypotheses for further study. I aim to continue developing both my experimental and computational skills as a life sciences researcher.
+
+## Research interests
+
+- Molecular and cellular biology, gene regulation and RNA biology
+- Cancer biology, tumor biology and therapeutic resistance
+- Genetics, functional genomics and precision medicine
+- Virology, viral genomics, host–pathogen interactions and innate immune signaling
+- Microbiology, microbial genomics and antimicrobial resistance
+- Integrative experimental and computational approaches to biological research
+
+Beyond the laboratory, I am committed to scientific education, public health awareness and capacity building. I founded BioHelixNode Research Laboratory and the Public Health Foundation of Liberia and contribute to student communities, peer learning and academic service.
 
 ## Explore my academic portfolio
+
+### Academic background and research
 
 - [Education and academic mobility](/education/) — degrees, exchanges and languages.
 - [Research and professional experience](/experience/) — research centers and internships.
 - [Research](/research/) — thesis and independent scientific investigations.
-- [Publications and scientific writing](/publications/) — journal article, abstracts and reports.
-- [Congress abstracts and proceedings](/abstracts/) — original scientific abstracts, DOIs and presentation materials.
-- [Conferences and congresses](/conferences/) — presentations, attendance and accepted abstracts.
-- [Projects and hackathons](/projects/) — computational biology, open science and innovation.
+- [Publications and scientific writing](/publications/) — journal article and other scientific outputs.
+- [Abstracts and proceedings](/abstracts/) — original abstracts, DOIs and presentation materials.
+- [Projects and hackathons](/projects/) — research training, scientific challenges and interdisciplinary innovation.
+- [Laboratory and computational skills](/skills/) — molecular methods, data analysis and research techniques.
+
+### Scientific events
+
+- [Scientific congresses](/congresses/) — poster and oral presentations.
+- [Scientific conferences](/conferences/) — attendance and accepted conference abstracts.
+- [Summits and public health forums](/summits/) — attendance and organization.
+
+### Professional development and service
+
 - [Certifications and training](/training/) — courses, summer schools and professional development.
 - [Awards and achievements](/achievements/) — recognition and milestones.
-- [Leadership and outreach](/outreach/) — scientific communities and public health initiatives.
-- [Technical skills](/skills/) — computational and laboratory methods.
+- [Leadership and outreach](/outreach/) — scientific communities, teaching and public health initiatives.
 - [Academic CV](/cv/) — concise overview.
 
-I welcome opportunities for research collaboration, interdisciplinary learning and scientific exchange.
+I welcome opportunities for research collaboration, experimental training, interdisciplinary learning and scientific exchange.
 
 [GitHub](https://github.com/mkromah) · [LinkedIn](https://www.linkedin.com/in/mkromah/) · [ResearchGate](https://www.researchgate.net/profile/Musa-Kromah-2)
