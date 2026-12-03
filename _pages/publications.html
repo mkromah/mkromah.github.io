@@ -1,36 +1,23 @@
 ---
-layout: archive
-title: "Publications"
+layout: single
+title: "Publications & Scientific Writing"
 permalink: /publications/
 author_profile: true
 ---
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<h2>Journal article</h2>
+<p>Kromah, M. A. H. (2025). <strong>Harnessing Liberia’s Genomic Wealth: A Multi-Species Strategy for Disease Surveillance, Sustainable Development, and Natural Heritage Protection.</strong> <em>African Journal of Genomics</em>, 1(1). Published December 2025.</p>
+<h2>Conference abstracts</h2>
+<ul>
+<li><strong>Metagenomic Mining of Marine Microbiomes for Novel Antibiotic Biosynthetic Pathways: A Bioinformatics Pipeline Using Public Deep-Sea Data.</strong> 2nd International Congress on Biotech Solutions for Sustainability, 2025. <a href="https://doi.org/10.13140/RG.2.2.17814.61765">Abstract DOI</a>.</li>
+<li><strong>The Evolutionary Biology of Infectious Diseases.</strong> International Students Science Congress, 2023. <a href="https://doi.org/10.13140/RG.2.2.15003.23840">Abstract DOI</a>.</li>
+<li><strong>Genomic Prediction and SHAP Interpretation of Meropenem Resistance in Klebsiella pneumoniae.</strong> ACUGEN 2026; also accepted for the Wellcome Connecting Science AMR meeting in 2026.</li>
+</ul>
+<h2>Other scientific writing and educational reports</h2>
+<ul>
+<li><em>Need for Novel Drug Delivery System in Advanced Cancer Condition</em> — earlier scientific writing; bibliographic details pending confirmation.</li>
+<li><em>Report on Sickle Cell Disease: A SimBio Virtual Lab Software Simulation</em> — educational report.</li>
+<li><em>The Importance of Evolutionary Thinking and Evolutionary Theory in Today's Society</em> (2023). <a href="https://doi.org/10.13140/RG.2.2.31780.45440">DOI</a>.</li>
+</ul>
+<h2>Research in preparation</h2>
+<p>Comparative genomics and phylogenomics of histamine-producing <em>Photobacterium</em> in seafood. Findings are being prepared for scientific reporting; not listed as published.</p>
+<p>See <a href="/conferences/">Conferences</a> for attendance and presentations.</p>
