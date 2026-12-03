@@ -1,64 +1,32 @@
 ---
-layout: archive
-title: "CV"
+layout: single
+title: "Academic CV"
 permalink: /cv/
 author_profile: true
-redirect_from:
-  - /resume
 ---
 
-{% include base_path %}
+## Education
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+- MSc, Interdisciplinary Biotechnology (thesis), Çukurova University, Türkiye — ongoing.
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+## Research experience
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+- Multi-omic analysis of acquired temozolomide-resistant glioblastoma.
+- Genomic prediction and SHAP interpretation of meropenem resistance in Klebsiella pneumoniae.
+- Comparative genomics and phylogenomics of histamine-producing Photobacterium.
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+## Leadership and service
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+- Founder, BioHelixNode Research Laboratory (2026–present).
+- Volunteer peer reviewer, Journal of Public Health in Africa (2026–present).
+- Founder, Public Health Foundation of Liberia (2022).
+
+## Technical interests and skills
+
+Python, genomic data analysis, machine learning, SHAP, comparative genomics, reproducible computational workflows and multi-omics analysis.
+
+## Recognition
+
+Third place, Best Poster Presentation, ACUGEN 5th Life Sciences Congress, Istanbul, April 2026.
+
+See [Achievements](/achievements/) for selected training and awards.
