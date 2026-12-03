@@ -1,19 +1,23 @@
 ---
 layout: single
-title: "Awards & Training"
+title: "Awards, Scholarships & Achievements"
 permalink: /achievements/
 author_profile: true
 ---
 
-## Awards
+## 2026
 
-- Third place, Best Poster Presentation — ACUGEN 5th Life Sciences Congress, Istanbul, April 2026.
+- **Third place — Best Poster Presentation**, ACUGEN 5th Life Sciences Congress, Acıbadem University, Istanbul, 18–19 April. Awarded for research on genomic prediction and SHAP interpretation of meropenem resistance in *Klebsiella pneumoniae*.
+- **Full-tuition scholarship** — Stanford Deep Data Research Center, Security and Privacy in Bioinformatics (40-hour program, August).
+- **Accepted conference poster** — Wellcome Connecting Science AMR meeting, March; acceptance does not establish attendance.
+- **MSc thesis proposal accepted** — interdisciplinary biotechnology, Çukurova University.
+- **Founder and organizer** — BioHelixNode Research Laboratory and its summer bioinformatics internship; founded the Bioinformatics & Computational Biology Club at Çukurova University.
 
-## Selected training
+## 2025 and earlier
 
-- Agentic AI in Healthcare — Stanford Deep Data Research Center, 2026.
-- Security and Privacy in Bioinformatics — Stanford Deep Data Research Center, 2026.
-- Antimicrobial Databases and Genotype Prediction: Data Sharing and Analysis — Wellcome Sanger Institute, 2026.
-- Python for Genomic Data Science — Johns Hopkins University, 2025.
-- Industrial Biotechnology — University of Manchester, 2024.
-- International Summer School in Global Health — ISGlobal, 2023.
+- Published article in the *African Journal of Genomics*, December 2025.
+- BSc in Biology completed, February 2025.
+- International academic mobility through Erasmus at the University of Coimbra and virtual exchange at Justus Liebig University Giessen.
+- Poster and oral presentations at scientific congresses in 2025 and 2023.
+
+See [Training](/training/) for certifications and [Conferences](/conferences/) for presentation details.
