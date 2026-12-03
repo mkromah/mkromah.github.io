@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title : "Musa Muttana"
+title : "Musa Al Hassan Kromah"
 title_separator          : "-"
-name : "Musa Muttana"
-description : "Academic portfolio | Biotechnology, Bioinformatics and Computational Biology"
+name : &name "Musa Al Hassan Kromah"
+description : &description "Academic portfolio | Biotechnology, Bioinformatics, Genomics and Public Health"
 url : "https://mkromah.github.io"
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -24,7 +24,7 @@ repository : "mkromah/mkromah.github.io"
 author:
   # Biographic information
   avatar : "https://github.com/mkromah.png"
-  name : "Musa Muttana"
+  name : "Musa Al Hassan Kromah"
   pronouns         : # example: "she/her"  
   bio : "MSc Biotechnology Researcher | Bioinformatics, Genomics and Computational Biology"
   location : "Adana, Türkiye"
