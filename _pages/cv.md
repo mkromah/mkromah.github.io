@@ -6,27 +6,27 @@ author_profile: true
 ---
 
 ## Education
+- MSc in Interdisciplinary Biotechnology, Çukurova University (September 2025–present; coursework GPA 3.80/4.00).
+- BSc in Biology, Çukurova University (September 2019–February 2025).
+- Virtual exchange in Biology, Justus Liebig University Giessen (October 2024–March 2025).
+- Erasmus exchange in Biology, University of Coimbra (February 2022–February 2023).
 
-- MSc, Interdisciplinary Biotechnology (thesis), Çukurova University, Türkiye — ongoing.
+## Experience
+- Graduate Researcher, Biotechnology Research and Application Center, Çukurova University.
+- Bioinformatics, NGS and Data Visualization Intern, HackBio.
+- Research Assistant Intern, Health Sciences Experimental Application and Research Center, Çukurova University.
+- Bioinformatics Research Intern, BioNome.
+- Biotechnology Summer Intern, Bversity.
+- Undergraduate Research Assistant Intern, Centre for Functional Ecology, University of Coimbra.
+- Research Associate Intern, BioLim Centre for Science & Technology.
 
-## Research experience
+## Research and publications
+See [Research](/research/), [Projects](/projects/) and [Publications](/publications/).
 
-- Multi-omic analysis of acquired temozolomide-resistant glioblastoma.
-- Genomic prediction and SHAP interpretation of meropenem resistance in Klebsiella pneumoniae.
-- Comparative genomics and phylogenomics of histamine-producing Photobacterium.
+## Academic service and leadership
+Founder, BioHelixNode Research Laboratory; founder, Bioinformatics & Computational Biology Club; volunteer peer reviewer, Journal of Public Health in Africa; founder and president, Public Health Foundation of Liberia.
 
-## Leadership and service
+## Further information
+[Conferences](/conferences/) · [Training](/training/) · [Awards](/achievements/) · [Leadership](/outreach/) · [Skills](/skills/)
 
-- Founder, BioHelixNode Research Laboratory (2026–present).
-- Volunteer peer reviewer, Journal of Public Health in Africa (2026–present).
-- Founder, Public Health Foundation of Liberia (2022).
-
-## Technical interests and skills
-
-Python, genomic data analysis, machine learning, SHAP, comparative genomics, reproducible computational workflows and multi-omics analysis.
-
-## Recognition
-
-Third place, Best Poster Presentation, ACUGEN 5th Life Sciences Congress, Istanbul, April 2026.
-
-See [Achievements](/achievements/) for selected training and awards.
+Languages: English (native), Turkish (C1), Arabic (A1–A2), Portuguese (A1).
