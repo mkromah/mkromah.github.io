@@ -13,6 +13,13 @@ author_profile: true
 - **MSc thesis proposal accepted** — interdisciplinary biotechnology, Çukurova University.
 - **Founder and organizer** — BioHelixNode Research Laboratory and its summer bioinformatics internship; founded the Bioinformatics & Computational Biology Club at Çukurova University.
 
+## Scholarships and mobility grants
+
+- **Stanford Data Ocean / Stanford Deep Data Research Center — Full-tuition scholarship**, Security and Privacy in Bioinformatics, 2026 (also listed above).
+- **Erasmus+ Student Mobility Scholarship**, University of Coimbra, Portugal, 2022.
+- **Erasmus+ Youth Mobility Grant**, UPSKILLED personal development training for youth workers, Germany, 2022.
+- **Türkiye Scholarships (Türkiye Bursları / YTB)** — fully funded undergraduate scholarship, 2019.
+
 ## 2025 and earlier
 
 - Published article in the *African Journal of Genomics*, December 2025.
