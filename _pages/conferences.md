@@ -19,15 +19,14 @@ Scientific sessions on infectious diseases, epidemic preparedness, health system
 
 *Genomic Prediction and SHAP Interpretation of Meropenem Resistance in Klebsiella pneumoniae.*
 
-[Research repository](https://github.com/mkromah/klebsiella-meropenem-amr-prediction) · [Abstract record](/abstracts/)
+[Research repository](https://github.com/mkromah/klebsiella-meropenem-amr-prediction) · [Abstract record](/congresses/)
 
 Acceptance is documented separately from attendance or presentation.
 
 ## Related event records
 
-- [Scientific Congresses](/congresses/) — poster and oral presentations at congresses.
 - [Summits & Public Health Forums](/summits/) — summit attendance and organization.
-- [Abstracts & Proceedings](/abstracts/) — congress abstracts, conference acceptances and symposium submissions, separated by type.
-- [Projects & Hackathons](/projects/) — hackathons and scientific challenges.
-- [Leadership & Outreach](/outreach/) — ideathons, speaking and community contributions.
+- [Congresses & Abstracts](/congresses/) — congress presentations, proceedings, conference acceptances and symposium submissions, separated by type.
+- [Hackathons & Competitions](/projects/) — hackathons and scientific challenges.
+- [Volunteering & Leadership](/outreach/) — ideathons, speaking and community contributions.
 - [Training](/training/) — courses and summer schools.
