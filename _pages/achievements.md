@@ -16,11 +16,18 @@ author_profile: true
 - **[Erasmus+ Youth Mobility Grant](https://erasmus-plus.ec.europa.eu/)**, UPSKILLED personal development training for youth workers, Germany, 2022.
 - **[Türkiye Scholarships (Türkiye Bursları / YTB)](https://www.turkiyeburslari.gov.tr/)** — fully funded undergraduate scholarship, 2019.
 
+## Undergraduate academic distinctions
+
+- **High Honor Student** — Spring semester 2023–2024, Çukurova University.
+- **Honor Student** — Spring semester 2022–2023, Çukurova University.
+- **Honor Student** — Fall semester 2020–2021, Çukurova University.
+
+See [Education](/education/) for undergraduate coursework and academic background.
+
 ## Academic and professional milestones
 
 ### 2026
 
-- Accepted conference poster — [Wellcome Connecting Science AMR meeting](https://coursesandconferences.wellcomeconnectingscience.org/event/antimicrobial-resistance-genomes-big-data-and-emerging-technologies-20260323/), March; attendance not implied.
 - MSc thesis proposal accepted — [Çukurova University](https://www.cu.edu.tr/en/).
 - Founded [BioHelixNode Research Laboratory](/outreach/) and the [Bioinformatics & Computational Biology Club](/outreach/); organized the summer bioinformatics internship.
 
