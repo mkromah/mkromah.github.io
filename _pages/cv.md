@@ -10,19 +10,19 @@ author_profile: true
 Biologist and MSc student in Interdisciplinary Biotechnology with a molecular laboratory foundation and practical experience in genomics and bioinformatics. Research interests include molecular and cellular biology, cancer biology, gene regulation, viral genomics, host–pathogen interactions and microbial genomics. Interested in integrating experimental biology with computational approaches.
 
 ## Education
-- MSc in Interdisciplinary Biotechnology, Çukurova University (September 2025–present; coursework GPA 3.80/4.00).
-- BSc in Biology, Çukurova University (September 2019–February 2025).
-- Virtual exchange in Biology, Justus Liebig University Giessen (October 2024–March 2025).
-- Erasmus exchange in Biology, University of Coimbra (February 2022–February 2023).
+- MSc in Interdisciplinary Biotechnology, [Çukurova University](https://www.cu.edu.tr/en/) (September 2025–present; coursework GPA 3.80/4.00).
+- BSc in Biology, [Çukurova University](https://www.cu.edu.tr/en/) (September 2019–February 2025).
+- Virtual exchange in Biology, [Justus Liebig University Giessen](https://www.uni-giessen.de/en) (October 2024–March 2025).
+- Erasmus exchange in Biology, [University of Coimbra](https://www.uc.pt/en/) (February 2022–February 2023).
 
 ## Experience
-- Graduate Researcher, Biotechnology Research and Application Center, Çukurova University.
-- Bioinformatics, NGS and Data Visualization Intern, HackBio.
-- Research Assistant Intern, Health Sciences Experimental Application and Research Center, Çukurova University.
-- Bioinformatics Research Intern, BioNome.
-- Biotechnology Summer Intern, Bversity.
-- Undergraduate Research Assistant Intern, Centre for Functional Ecology, University of Coimbra.
-- Research Associate Intern, BioLim Centre for Science & Technology.
+- Graduate Researcher, [Biotechnology Research and Application Center](https://www.cu.edu.tr/en/research/research-centres/), [Çukurova University](https://www.cu.edu.tr/en/).
+- Bioinformatics, NGS and Data Visualization Intern, [HackBio](https://www.thehackbio.com/).
+- Research Assistant Intern, [Health Sciences Experimental Application and Research Center](https://sabidam.cukurova.edu.tr/), [Çukurova University](https://www.cu.edu.tr/en/).
+- Bioinformatics Research Intern, [BioNome](https://bionome.in/about-us/).
+- Biotechnology Summer Intern, [Bversity](https://bversity.io/).
+- Undergraduate Research Assistant Intern, [Centre for Functional Ecology](https://cfe.uc.pt/), [University of Coimbra](https://www.uc.pt/en/).
+- Research Associate Intern, [BioLim Centre for Science & Technology](https://www.biolim.org/programmes/).
 
 ## Research methods
 
@@ -34,7 +34,7 @@ Complementary computational experience: genomic and transcriptomic data analysis
 See [Research](/research/), [Projects](/projects/) and [Publications](/publications/).
 
 ## Academic service and leadership
-Founder, BioHelixNode Research Laboratory; founder, Bioinformatics & Computational Biology Club; volunteer peer reviewer, Journal of Public Health in Africa; founder and president, Public Health Foundation of Liberia.
+Founder, [BioHelixNode Research Laboratory](/outreach/); founder, [Bioinformatics & Computational Biology Club](/outreach/); volunteer peer reviewer, [Journal of Public Health in Africa](https://publichealthinafrica.org/); founder and president, [Public Health Foundation of Liberia](https://www.linkedin.com/company/phfliberia/).
 
 ## Further information
 [Congresses](/congresses/) · [Conferences](/conferences/) · [Summits](/summits/) · [Abstracts](/abstracts/) · [Training](/training/) · [Awards](/achievements/) · [Leadership](/outreach/) · [Skills](/skills/)
