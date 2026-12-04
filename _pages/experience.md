@@ -1,9 +1,11 @@
 ---
 layout: single
-title: "Research & Professional Experience"
+title: "Research Appointments & Internships"
 permalink: /experience/
 author_profile: true
 ---
+
+This page records my institutional appointments, internships and research training: where I worked, my role and the experience I gained. For the scientific questions, methods, results and outputs of individual studies, see [Research Projects](/research/).
 
 ## Graduate Researcher — [Biotechnology Research and Application Center](https://www.cu.edu.tr/en/research/research-centres/), [Çukurova University](https://www.cu.edu.tr/en/)
 October 2025–present · Adana, Türkiye
@@ -40,4 +42,4 @@ Field sampling, ecological metadata collection and analysis of land-use effects 
 
 Literature review, scientific research and reporting activities.
 
-See also [Leadership & Outreach](/outreach/) and [Technical Skills](/skills/).
+See also [Volunteering & Leadership](/outreach/) and [Technical Skills](/skills/).
