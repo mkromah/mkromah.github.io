@@ -20,15 +20,15 @@ Laboratory record keeping, sample handling, experimental documentation and biolo
 
 ## Genomics and bioinformatics experience
 
-Project-based experience with NGS quality control, read trimming, alignment, feature quantification, RNA-seq differential expression, variant analysis, functional annotation, comparative genomics, phylogenetics, gene-cluster synteny, GO/KEGG enrichment and cross-cohort transcriptomic analysis. Familiarity with multi-omics approaches and training exposure to molecular docking and molecular dynamics.
+Project-based experience with NGS quality control, read trimming, alignment, feature quantification, RNA-seq differential expression, variant analysis, functional annotation, comparative genomics, phylogenetics, gene-cluster synteny, [GO/KEGG](https://www.kegg.jp/) enrichment and cross-cohort transcriptomic analysis. Familiarity with multi-omics approaches and training exposure to molecular docking and molecular dynamics.
 
 ## Data analysis and reproducible research
 
-Python, R, Bash/Linux, Git/GitHub, pandas, scikit-learn, Biopython, statistical analysis, data visualization, cross-validation and SHAP. Familiarity with Galaxy and Nextflow.
+Python, R, Bash/Linux, Git/GitHub, [pandas](https://pandas.pydata.org/), [scikit-learn](https://scikit-learn.org/), [Biopython](https://biopython.org/), statistical analysis, data visualization, cross-validation and [SHAP](https://shap.readthedocs.io/). Familiarity with [Galaxy](https://galaxyproject.org/) and [Nextflow](https://www.nextflow.io/).
 
 ## Genomic tools and biological databases
 
-FastQC, fastp, MultiQC, BWA, HISAT2, SAMtools, featureCounts, DESeq2, BLAST, NCBI/GenBank, SRA Toolkit, BV-BRC, CARD, GEO, TCGA/UCSC Xena, CGGA and ClinVar.
+[FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/), [fastp](https://github.com/OpenGene/fastp), [MultiQC](https://multiqc.info/), [BWA](https://github.com/lh3/bwa), [HISAT2](https://daehwankimlab.github.io/hisat2/), [SAMtools](https://www.htslib.org/), [featureCounts](https://subread.sourceforge.net/), [DESeq2](https://bioconductor.org/packages/DESeq2/), [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi), [NCBI/GenBank](https://www.ncbi.nlm.nih.gov/genbank/), [SRA Toolkit](https://github.com/ncbi/sra-tools), [BV-BRC](https://www.bv-brc.org/), [CARD](https://card.mcmaster.ca/), [GEO](https://www.ncbi.nlm.nih.gov/geo/), [TCGA/UCSC Xena](https://xenabrowser.net/), [CGGA](http://www.cgga.org.cn/) and [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/).
 
 ## Scientific communication
 
