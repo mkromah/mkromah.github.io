@@ -20,9 +20,9 @@ Links to individual credentials are included where available. Other links point 
 
 ## Data analysis, AI and research methods
 
-- [Stanford Deep Data Research Center](https://www.linkedin.com/company/deep-data-stanford/) — [Agentic AI in Healthcare](https://web.cvent.com/event/dc4d19d8-56d1-458b-adbc-74168d5b68bd/register?environment=P2) (November 2026).
+- [Stanford Deep Data Research Center](https://www.linkedin.com/company/deep-data-stanford/) — [Agentic AI in Healthcare](https://web.cvent.com/event/dc4d19d8-56d1-458b-adbc-74168d5b68bd/register?environment=P2) (November 2026; scholarship awarded).
 - [Stanford Deep Data Research Center](https://www.linkedin.com/company/deep-data-stanford/) — Security and Privacy in Bioinformatics (August 2026; 40 hours, full-tuition scholarship).
-- [Stanford Deep Data Research Center](https://www.linkedin.com/company/deep-data-stanford/) — [Fundamentals of Data Science in Precision Medicine and Cloud Computing](https://uit.stanford.edu/service/techtraining/class/get-certified-aiml-and-bioinformatics-precision-medicine) (January 2026).
+- [Stanford Deep Data Research Center](https://www.linkedin.com/company/deep-data-stanford/) — [Fundamentals of Data Science in Precision Medicine and Cloud Computing](https://uit.stanford.edu/service/techtraining/class/get-certified-aiml-and-bioinformatics-precision-medicine) (January 2026; scholarship awarded).
 - [IBM](https://www.ibm.com/) — [Machine Learning Introduction for Everyone](https://www.coursera.org/verify/J8VJSKVBMDDS) (June 2025). [Credential](https://www.coursera.org/verify/J8VJSKVBMDDS).
 - [LinkedIn Learning](https://www.linkedin.com/learning/) — [Python for Non-Programmers](https://www.linkedin.com/learning/python-for-non-programmers) (November 2024).
 - [Coursera Project Network](https://www.coursera.org/) — [Introduction to Data Analysis Using Excel](https://www.coursera.org/projects/introduction-data-analysis-microsoft-excel) (June 2024).
@@ -30,6 +30,8 @@ Links to individual credentials are included where available. Other links point 
 - [LinkedIn Learning](https://www.linkedin.com/learning/) — Python Projects (July 2022).
 
 ### [Stanford Data Ocean](https://uit.stanford.edu/service/techtraining/class/get-certified-aiml-and-bioinformatics-precision-medicine) — additional individual certificates (January 2026)
+
+All my Stanford Data Ocean courses were undertaken with awarded scholarships. The certificates below were earned through scholarship-supported training.
 
 - Bioinformatics.
 - Cloud Computing.
