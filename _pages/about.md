@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am Musa Al Hassan Kromah (M. A. H. Kromah), a biologist and MSc student in Interdisciplinary Biotechnology at [Çukurova University](https://www.cu.edu.tr/en/), Türkiye. I am interested in understanding the molecular and cellular mechanisms of disease, particularly in cancer, and how genetic and environmental factors influence biological systems.
+A biologist and MSc student in Interdisciplinary Biotechnology at [Çukurova University](https://www.cu.edu.tr/en/), Türkiye, I am interested in the molecular and cellular mechanisms of disease, particularly cancer, and how genetic and environmental factors influence biological systems.
 
 I hold a BSc in Biology from [Çukurova University](https://www.cu.edu.tr/en/) and have studied through international exchange programs at the [University of Coimbra](https://www.uc.pt/en/) in Portugal and [Justus Liebig University Giessen](https://www.uni-giessen.de/en) in Germany. My research experience spans molecular biotechnology, cancer genomics, microbial genomics, antimicrobial resistance and environmental biology.
 
