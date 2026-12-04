@@ -5,7 +5,7 @@ permalink: /education/
 author_profile: true
 ---
 
-## Çukurova University — Adana, Türkiye
+## [Çukurova University](https://www.cu.edu.tr/en/) — Adana, Türkiye
 
 **MSc in Interdisciplinary Biotechnology (English, thesis track)** · September 2025–present
 
@@ -15,11 +15,11 @@ Coursework GPA: 3.80/4.00. Expected graduation: September 2027. My accepted thes
 
 ## International academic mobility
 
-### Justus Liebig University Giessen, Germany
+### [Justus Liebig University Giessen](https://www.uni-giessen.de/en), Germany
 Virtual exchange in Biology · October 2024–March 2025.
 
-### University of Coimbra, Portugal
-Erasmus exchange in Biology · February 2022–February 2023. Alongside my studies, I gained research experience at the Centre for Functional Ecology and participated in intercultural community activities.
+### [University of Coimbra](https://www.uc.pt/en/), Portugal
+Erasmus exchange in Biology · February 2022–February 2023. Alongside my studies, I gained research experience at the [Centre for Functional Ecology](https://cfe.uc.pt/) and participated in intercultural community activities.
 
 ## Languages
 
