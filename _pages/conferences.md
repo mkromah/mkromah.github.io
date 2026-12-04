@@ -7,14 +7,14 @@ author_profile: true
 
 ## Conferences attended
 
-### International Conference on Public Health in Africa — December 2021
-Africa CDC · Participant
+### [International Conference on Public Health in Africa](https://cphia2021.com/) — December 2021
+[Africa CDC](https://africacdc.org/) · Participant
 
 Scientific sessions on infectious diseases, epidemic preparedness, health systems and public health policy.
 
 ## Accepted conference abstracts
 
-### Wellcome Connecting Science: Antimicrobial Resistance – Genomes, Big Data and Emerging Technologies
+### [Wellcome Connecting Science: Antimicrobial Resistance – Genomes, Big Data and Emerging Technologies](https://coursesandconferences.wellcomeconnectingscience.org/event/antimicrobial-resistance-genomes-big-data-and-emerging-technologies-20260323/)
 23–25 March 2026 · Poster accepted.
 
 *Genomic Prediction and SHAP Interpretation of Meropenem Resistance in Klebsiella pneumoniae.*
