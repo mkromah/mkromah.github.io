@@ -8,9 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-I am Musa Al Hassan Kromah (M. A. H. Kromah), a biologist and MSc student in Interdisciplinary Biotechnology at Çukurova University, Türkiye. I am interested in understanding the molecular and cellular mechanisms of disease, particularly in cancer, and how genetic and environmental factors influence biological systems.
+I am Musa Al Hassan Kromah (M. A. H. Kromah), a biologist and MSc student in Interdisciplinary Biotechnology at [Çukurova University](https://www.cu.edu.tr/en/), Türkiye. I am interested in understanding the molecular and cellular mechanisms of disease, particularly in cancer, and how genetic and environmental factors influence biological systems.
 
-I hold a BSc in Biology from Çukurova University and have studied through international exchange programs at the University of Coimbra in Portugal and Justus Liebig University Giessen in Germany. My research experience spans molecular biotechnology, cancer genomics, microbial genomics, antimicrobial resistance and environmental biology.
+I hold a BSc in Biology from [Çukurova University](https://www.cu.edu.tr/en/) and have studied through international exchange programs at the [University of Coimbra](https://www.uc.pt/en/) in Portugal and [Justus Liebig University Giessen](https://www.uni-giessen.de/en) in Germany. My research experience spans molecular biotechnology, cancer genomics, microbial genomics, antimicrobial resistance and environmental biology.
 
 My current master's thesis investigates RNA methylation, viral-mimicry signaling and acquired temozolomide resistance in glioblastoma. I am particularly interested in research that combines molecular and cellular experiments with genomics and computational analysis.
 
@@ -25,7 +25,7 @@ My training includes a foundation in molecular and microbiological laboratory me
 - Microbiology, microbial genomics and antimicrobial resistance
 - Integrative experimental and computational approaches to biological research
 
-Beyond the laboratory, I am committed to scientific education, public health awareness and capacity building. I founded BioHelixNode Research Laboratory and the Public Health Foundation of Liberia and contribute to student communities, peer learning and academic service.
+Beyond the laboratory, I am committed to scientific education, public health awareness and capacity building. I founded [BioHelixNode Research Laboratory](/outreach/#founder--biohelixnode-research-laboratory) and the [Public Health Foundation of Liberia](https://www.linkedin.com/company/phfliberia/) and contribute to student communities, peer learning and academic service.
 
 ## Explore my academic portfolio
 
