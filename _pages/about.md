@@ -40,7 +40,7 @@ Beyond the laboratory, I am committed to scientific education, public health awa
 ### Scientific events
 
 - [Congresses and abstracts](/congresses/) — poster and oral presentations, abstracts, DOIs and proceedings.
-- [Scientific conferences](/conferences/) — attendance and accepted conference abstracts.
+- [Scientific conferences](/conferences/) — confirmed attendance and scientific meetings.
 - [Summits and public health forums](/summits/) — attendance and organization.
 
 ### Professional development and service
