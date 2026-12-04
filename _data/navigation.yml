@@ -3,29 +3,27 @@ main:
     url: /
   - title: "Education"
     url: /education/
-  - title: "Research"
+  - title: "Research Projects"
     url: /research/
   - title: "Experience"
     url: /experience/
-  - title: "Skills"
-    url: /skills/
   - title: "Publications"
     url: /publications/
-  - title: "Abstracts"
-    url: /abstracts/
-  - title: "Congresses"
+  - title: "Congresses & Abstracts"
     url: /congresses/
   - title: "Conferences"
     url: /conferences/
   - title: "Summits"
     url: /summits/
-  - title: "Projects"
+  - title: "Hackathons & Competitions"
     url: /projects/
+  - title: "Volunteering & Leadership"
+    url: /outreach/
   - title: "Training"
     url: /training/
   - title: "Awards"
     url: /achievements/
-  - title: "Leadership"
-    url: /outreach/
+  - title: "Skills"
+    url: /skills/
   - title: "CV"
     url: /cv/
