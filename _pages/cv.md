@@ -15,7 +15,7 @@ Biologist and MSc student in Interdisciplinary Biotechnology with a molecular la
 - Virtual exchange in Biology, [Justus Liebig University Giessen](https://www.uni-giessen.de/en) (October 2024–March 2025).
 - Erasmus exchange in Biology, [University of Coimbra](https://www.uc.pt/en/) (February 2022–February 2023).
 
-## Experience
+## Research appointments & internships
 - Graduate Researcher, [Biotechnology Research and Application Center](https://www.cu.edu.tr/en/research/research-centres/), [Çukurova University](https://www.cu.edu.tr/en/).
 - Bioinformatics, NGS and Data Visualization Intern, [HackBio](https://www.thehackbio.com/).
 - Research Assistant Intern, [Health Sciences Experimental Application and Research Center](https://sabidam.cukurova.edu.tr/), [Çukurova University](https://www.cu.edu.tr/en/).
@@ -31,12 +31,12 @@ Molecular and microbiological laboratory foundation: DNA/RNA extraction, PCR/qPC
 Complementary computational experience: genomic and transcriptomic data analysis, Python, R, Bash and reproducible workflows. See [Skills & Methods](/skills/) for details.
 
 ## Research and publications
-See [Research](/research/), [Projects](/projects/) and [Publications](/publications/).
+See [Research Projects](/research/) and [Publications](/publications/).
 
-## Academic service and leadership
+## Volunteering, academic service and leadership
 Founder, [BioHelixNode Research Laboratory](/outreach/); founder, [Bioinformatics & Computational Biology Club](/outreach/); volunteer peer reviewer, [Journal of Public Health in Africa](https://publichealthinafrica.org/); founder and president, [Public Health Foundation of Liberia](https://www.linkedin.com/company/phfliberia/).
 
 ## Further information
-[Congresses](/congresses/) · [Conferences](/conferences/) · [Summits](/summits/) · [Abstracts](/abstracts/) · [Training](/training/) · [Awards](/achievements/) · [Leadership](/outreach/) · [Skills](/skills/)
+[Congresses & Abstracts](/congresses/) · [Conferences](/conferences/) · [Summits](/summits/) · [Hackathons & Competitions](/projects/) · [Training](/training/) · [Awards](/achievements/) · [Volunteering & Leadership](/outreach/) · [Skills](/skills/)
 
 Languages: English (native), Turkish (C1), Arabic (A1–A2), Portuguese (A1).
