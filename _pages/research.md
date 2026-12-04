@@ -1,11 +1,11 @@
 ---
 layout: single
-title: "Research"
+title: "Research Projects"
 permalink: /research/
 author_profile: true
 ---
 
-My research interests center on molecular and cellular mechanisms of disease, with particular emphasis on cancer biology, gene regulation, genetics and microbial biology. I use genomics and computational analysis to complement biological investigation, and aim to develop further experimental research experience. The projects below reflect my actual research and training; viral genomics and virology are developing research interests.
+My research interests center on molecular and cellular mechanisms of disease, with particular emphasis on cancer biology, gene regulation, genetics and microbial biology. I use genomics and computational analysis to complement biological investigation, and aim to develop further experimental research experience. The projects below describe scientific investigations and research training, organized by biological subject. Viral genomics and virology are developing research interests. For the institutions and roles in which I gained experience, see [Appointments & Internships](/experience/).
 
 ## Cancer biology, RNA regulation and genomics
 
@@ -57,4 +57,25 @@ Undergraduate research at the [Centre for Functional Ecology](https://cfe.uc.pt/
 
 My published scientific writing explores multi-species genomic resources for disease surveillance, sustainable development and natural heritage protection in Liberia. [Published journal article](https://journals.imist.ma/index.php/afrigenomics/article/view/5379).
 
-See [Publications](/publications/), [Projects](/projects/) and [Experience](/experience/) for related work.
+## Research training and applied genomics projects
+
+### Clinical whole-genome sequencing: CFTR variant analysis
+[HackBio](https://www.thehackbio.com/) training project · April 2025
+
+Sequencing quality control, [BWA](https://github.com/lh3/bwa)/[SAMtools](https://www.htslib.org/)-based processing, variant annotation with [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/), and structured interpretation of a cystic fibrosis training case. This was an educational case study, not clinical diagnosis. [HackBio project repository](https://github.com/mkromah/HackBio-Bioinformatics-Intership).
+
+### Staphylococcus aureus RNA-seq in periprosthetic joint infections
+[HackBio](https://www.thehackbio.com/) project · March 2025
+
+A differential expression workflow using [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/), [fastp](https://github.com/OpenGene/fastp), [HISAT2](https://daehwankimlab.github.io/hisat2/), feature quantification, [DESeq2](https://bioconductor.org/packages/DESeq2/) and GO/KEGG pathway analysis. [HackBio project repository](https://github.com/mkromah/HackBio-Bioinformatics-Intership).
+
+### [HackBio](https://www.thehackbio.com/) BioCoding and data visualization
+2025 onward · Project-based learning in sequence processing, Python/R programming, genomic data visualization and reproducible documentation.
+
+### Mosquito species classification for vector surveillance
+
+June–October 2023 · Independent challenge
+
+Computer vision and machine learning for mosquito detection and species classification, with potential applications in vector surveillance. [Code repository](https://github.com/mkromah/AICrowd-Mosquito).
+
+See [Publications](/publications/), [Congresses & Abstracts](/congresses/), [Hackathons & Competitions](/projects/) and [Appointments & Internships](/experience/) for related work.
