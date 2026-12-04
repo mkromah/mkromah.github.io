@@ -23,7 +23,7 @@ The biological question is whether METTL3-associated RNA regulation is linked to
 
 **Independent research · 2026–present**
 
-Developing reproducible workflows using TCGA/UCSC Xena, CGGA and GEO datasets for biomarker exploration, cross-cohort validation, feature ranking and biological interpretation.
+Developing reproducible workflows using [TCGA/UCSC Xena](https://xenabrowser.net/), [CGGA](http://www.cgga.org.cn/) and [GEO](https://www.ncbi.nlm.nih.gov/geo/) datasets for biomarker exploration, cross-cohort validation, feature ranking and biological interpretation.
 
 [Project repository](https://github.com/mkromah/gbm-multisource-biomarker-project)
 
@@ -33,7 +33,7 @@ Developing reproducible workflows using TCGA/UCSC Xena, CGGA and GEO datasets fo
 
 **MSc research project · November 2025**
 
-Developed a Random Forest pipeline using public NCBI and BV-BRC genomic data. Five-fold cross-validation yielded mean F1 = 0.955 (SD 0.007). SHAP was used to investigate influential genomic features. These are internal evaluation results, not evidence of clinical deployment.
+Developed a Random Forest pipeline using public [NCBI](https://www.ncbi.nlm.nih.gov/) and [BV-BRC](https://www.bv-brc.org/) genomic data. Five-fold cross-validation yielded mean F1 = 0.955 (SD 0.007). [SHAP](https://shap.readthedocs.io/) was used to investigate influential genomic features. These are internal evaluation results, not evidence of clinical deployment.
 
 [Code, results and figures](https://github.com/mkromah/klebsiella-meropenem-amr-prediction) · [Congress abstracts](/abstracts/)
 
@@ -51,7 +51,7 @@ Public deep-sea microbiome data and metagenomic mining for potential antibiotic 
 
 ### Ecological and environmental research
 
-Undergraduate research at the Centre for Functional Ecology, University of Coimbra, investigating land-use impacts on biodiversity and plant communities through field sampling and ecological data analysis.
+Undergraduate research at the [Centre for Functional Ecology](https://cfe.uc.pt/), [University of Coimbra](https://www.uc.pt/en/), investigating land-use impacts on biodiversity and plant communities through field sampling and ecological data analysis.
 
 ### Public health genomics
 
