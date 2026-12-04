@@ -35,7 +35,7 @@ Developing reproducible workflows using [TCGA/UCSC Xena](https://xenabrowser.net
 
 Developed a Random Forest pipeline using public [NCBI](https://www.ncbi.nlm.nih.gov/) and [BV-BRC](https://www.bv-brc.org/) genomic data. Five-fold cross-validation yielded mean F1 = 0.955 (SD 0.007). [SHAP](https://shap.readthedocs.io/) was used to investigate influential genomic features. These are internal evaluation results, not evidence of clinical deployment.
 
-[Code, results and figures](https://github.com/mkromah/klebsiella-meropenem-amr-prediction) · [Congress abstracts](/abstracts/)
+[Code, results and figures](https://github.com/mkromah/klebsiella-meropenem-amr-prediction) · [Congresses & Abstracts](/congresses/)
 
 ### Comparative genomics of histamine-producing Photobacterium
 
