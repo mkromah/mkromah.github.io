@@ -11,7 +11,13 @@ author_profile: true
 
 ## Scholarships and mobility grants
 
-- **[Stanford Data Ocean / Stanford Deep Data Research Center](https://uit.stanford.edu/service/techtraining/class/get-certified-aiml-and-bioinformatics-precision-medicine) — Full-tuition scholarship**, Security and Privacy in Bioinformatics, 2026.
+- **[Stanford Data Ocean / Stanford Deep Data Research Center](https://uit.stanford.edu/service/techtraining/class/get-certified-aiml-and-bioinformatics-precision-medicine) — Scholarship awards (2026).** All Stanford Data Ocean courses undertaken were scholarship-supported, including:
+  - Fundamentals of Data Science in Precision Medicine and Cloud Computing — January 2026.
+  - Security and Privacy in Bioinformatics (40 hours) — August 2026; full-tuition scholarship.
+  - Agentic AI in Healthcare — November 2026.
+  - Additional individual certificates earned through scholarship-supported training.
+
+  [See Stanford Data Ocean training and certificates](/training/).
 - **[Erasmus+ Student Mobility Scholarship](https://erasmus-plus.ec.europa.eu/)**, [University of Coimbra](https://www.uc.pt/en/), Portugal, 2022.
 - **[Erasmus+ Youth Mobility Grant](https://erasmus-plus.ec.europa.eu/)**, UPSKILLED personal development training for youth workers, Germany, 2022.
 - **[Türkiye Scholarships (Türkiye Bursları / YTB)](https://www.turkiyeburslari.gov.tr/)** — fully funded undergraduate scholarship, 2019.
