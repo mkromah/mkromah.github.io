@@ -17,6 +17,6 @@ This experience inspired the [Liberia National Health Summit](https://www.linked
 ### [Liberia National Health Summit](https://www.linkedin.com/posts/phfliberia_liberianationalhealthsummit2023-publichealth-activity-7083061343808831488-AEf8)
 Founder and organizer through the [Public Health Foundation of Liberia](https://www.linkedin.com/company/phfliberia/), established in 2022. Worked with health professionals, students and partners over three years to promote public health dialogue and awareness.
 
-See [Leadership & Outreach](/outreach/) for related public health engagement.
+See [Volunteering & Leadership](/outreach/) for related public health engagement.
 
-[Scientific congresses](/congresses/) · [Conferences](/conferences/)
+[Congresses & Abstracts](/congresses/) · [Conferences](/conferences/)
