@@ -32,16 +32,14 @@ Beyond the laboratory, I am committed to scientific education, public health awa
 ### Academic background and research
 
 - [Education and academic mobility](/education/) — degrees, exchanges and languages.
-- [Research and professional experience](/experience/) — research centers and internships.
-- [Research](/research/) — thesis and independent scientific investigations.
+- [Research projects](/research/) — thesis, independent studies and applied biological research projects.
+- [Research appointments and internships](/experience/) — institutional roles, laboratory experience and research training.
 - [Publications and scientific writing](/publications/) — journal article and other scientific outputs.
-- [Abstracts and proceedings](/abstracts/) — original abstracts, DOIs and presentation materials.
-- [Projects and hackathons](/projects/) — research training, scientific challenges and interdisciplinary innovation.
 - [Laboratory and computational skills](/skills/) — molecular methods, data analysis and research techniques.
 
 ### Scientific events
 
-- [Scientific congresses](/congresses/) — poster and oral presentations.
+- [Congresses and abstracts](/congresses/) — poster and oral presentations, abstracts, DOIs and proceedings.
 - [Scientific conferences](/conferences/) — attendance and accepted conference abstracts.
 - [Summits and public health forums](/summits/) — attendance and organization.
 
@@ -49,7 +47,8 @@ Beyond the laboratory, I am committed to scientific education, public health awa
 
 - [Certifications and training](/training/) — courses, summer schools and professional development.
 - [Awards and achievements](/achievements/) — recognition and milestones.
-- [Leadership and outreach](/outreach/) — scientific communities, teaching and public health initiatives.
+- [Volunteering and leadership](/outreach/) — scientific communities, teaching, service and public health initiatives.
+- [Hackathons and competitions](/projects/) — collaborative challenges, game jams and interdisciplinary innovation.
 - [Academic CV](/cv/) — concise overview.
 
 I welcome opportunities for research collaboration, experimental training, interdisciplinary learning and scientific exchange.
