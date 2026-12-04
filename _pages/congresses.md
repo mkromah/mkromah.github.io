@@ -5,9 +5,9 @@ permalink: /congresses/
 author_profile: true
 ---
 
-A record of scientific congress presentations, their corresponding abstracts and proceedings, and separately identified conference abstract acceptances and other submissions. Each presented congress is listed once with its research summary and original source links where available. Author numbers indicate the order of the names, not institutional affiliations. Abstract summaries are paraphrased; linked original records provide the published text.
+A record of congresses at which I personally presented research, with each presentation's authors, abstract summary, proceedings and original source links where available. Author numbers indicate the order of the names, not institutional affiliations. Abstract summaries are paraphrased; linked original records provide the published text.
 
-## Congress presentations and published abstracts
+## Congress presentations & abstracts
 
 ### 2026 — [ACUGEN 5th Life Sciences Congress](https://www.acibadem.edu.tr/en/events/5th-life-sciences-congress)
 
@@ -46,15 +46,3 @@ The original ACUGEN abstract book entry and DOI are not yet available in this po
 **Abstract summary:** This literature-based study examined pathogen evolution, host–pathogen coevolution and mechanisms shaping infectious disease emergence. It considered immune selection, demographic and ecological conditions, antigenic variation, genetic diversity and horizontal gene transfer. The work connects evolutionary mechanisms to disease surveillance and public health control strategies.
 
 [Original conference paper on ResearchGate](https://www.researchgate.net/publication/376522130_The_Evolutionary_Biology_of_Infectious_Diseases) · [DOI](https://doi.org/10.13140/RG.2.2.15003.23840) · [Official abstract book](https://sciencecon.org/7-issc-2023-abstract-book/) · [Presentation slides](https://www.researchgate.net/publication/371069703_The_Evolutionary_Biology_of_Infectious_Diseases)
-
-## Conference abstracts — accepted
-
-### [Wellcome Connecting Science — Antimicrobial Resistance: Genomes, Big Data and Emerging Technologies](https://coursesandconferences.wellcomeconnectingscience.org/event/antimicrobial-resistance-genomes-big-data-and-emerging-technologies-20260323/)
-23–25 March 2026. Accepted poster on genomic prediction and [SHAP](https://shap.readthedocs.io/) interpretation of meropenem resistance in *K. pneumoniae*. [Research repository](https://github.com/mkromah/klebsiella-meropenem-amr-prediction). Acceptance is recorded separately from actual attendance; no proceedings DOI confirmed.
-
-## Other scientific abstract submissions
-
-### [HIBIT 2026](https://hibit.acibadem.edu.tr/)
-Abstract submitted on meropenem resistance prediction; acceptance, presentation and publication status not confirmed. [Related research](https://github.com/mkromah/klebsiella-meropenem-amr-prediction).
-
-[Conference attendance and participation](/conferences/) · [Summits](/summits/) · [Journal publications and scientific writing](/publications/)
