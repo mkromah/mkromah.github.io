@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Leadership, Teaching & Community Engagement"
+title: "Volunteering & Leadership"
 permalink: /outreach/
 author_profile: true
 ---
@@ -61,7 +61,7 @@ Organized language exchange activities, welcomed participants and supported inte
 
 See [Summits](/summits/) for public health forums, [Congresses](/congresses/) for congress presentations and [Conferences](/conferences/) for conference participation.
 
-## Additional volunteering, ambassador roles and memberships
+## Volunteering and ambassador roles
 
 Selected activities recorded on my [LinkedIn profile](https://www.linkedin.com/in/mkromah/):
 
@@ -73,4 +73,6 @@ Selected activities recorded on my [LinkedIn profile](https://www.linkedin.com/i
 - European Solidarity Corps for Youth (ESC4Y) — volunteer, August 2022.
 - [Green Crescent](https://www.yesilay.org.tr/en) — student volunteer (since 2022, as listed).
 - Turkish American Association — English language teaching (listed from May 2023).
+## Additional professional and student memberships
+
 - [EIT Health Innovation Community](https://eithealth.eu/), [Erasmus Students Network](https://esn.org/), [American Society for Microbiology](https://asm.org/) (student membership), African Students Association of Adana and Liberian Students Association of Türkiye — membership affiliations listed on LinkedIn.
