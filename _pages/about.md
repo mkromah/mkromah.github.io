@@ -60,4 +60,4 @@ Beyond the laboratory, I am committed to scientific education, public health awa
 
 I welcome opportunities for research collaboration, experimental training, interdisciplinary learning and scientific exchange.
 
-[GitHub](https://github.com/mkromah) · [LinkedIn](https://www.linkedin.com/in/mkromah/) · [ResearchGate](https://www.researchgate.net/profile/Musa-Kromah-2)
+[GitHub](https://github.com/mkromah) · [LinkedIn](https://www.linkedin.com/in/mkromah/) · [ResearchGate](https://www.researchgate.net/profile/Musa-Kromah-2) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=D0oey7sAAAAJ) · [ORCID](https://orcid.org/0000-0003-3648-6906)
