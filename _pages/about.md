@@ -27,6 +27,13 @@ My training includes a foundation in molecular and microbiological laboratory me
 
 Beyond the laboratory, I am committed to scientific education, public health awareness and capacity building. I founded [BioHelixNode Research Laboratory](/outreach/#founder--biohelixnode-research-laboratory) and the [Public Health Foundation of Liberia](https://www.linkedin.com/company/phfliberia/) and contribute to student communities, peer learning and academic service.
 
+## Recent academic activity
+
+- **December 2026:** Contributing to the [5th BioHackathon Germany](/projects/) project on synthetic genome, exposome and phenotype datasets, exploring population-genetic simulation and gene–environment research.
+- **November 2026:** Developed [MalariaScope](https://github.com/mkromah/MalariaScope), a microscopy-based malaria cell-image classification research prototype, and [TerraBiome](https://mkromah.itch.io/terrabiome), an educational game about soil biodiversity.
+
+[More hackathons and competitions](/projects/).
+
 ## Explore my academic portfolio
 
 ### Academic background and research
