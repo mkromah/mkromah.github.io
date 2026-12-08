@@ -25,10 +25,21 @@ Using the [NIH/NLM malaria cell image dataset](https://lhncbc.nlm.nih.gov/LHC-re
 
 [Live demo](https://malariascope-mkromah.streamlit.app/) · [GitHub repository](https://github.com/mkromah/MalariaScope) · [Evaluation and limitations](https://github.com/mkromah/MalariaScope/blob/main/docs/RESULTS.md) · [Hackathon website](https://ai-for-medicine.devpost.com/)
 
-### [BioHackathon Germany 2026](https://www.fz-juelich.de/en/ibg/ibg-5/news/5th-biohackathon-germany)
-Project: *Synthetic Multi-Modal Exposome–Genome–Phenotype Datasets for FAIR Gene–Environment Research.*
+### [5th BioHackathon Germany](https://www.denbi.de/de-nbi-events/2051-5th-biohackathon-germany) — 7–11 December 2026
 
-Team participant in a collaborative project exploring synthetic data resources for benchmarking gene–environment research methods.
+**Role:** Project team participant · Ongoing collaborative research
+
+**Project:** [Synthetic Multi-Modal Exposome–Genome–Phenotype Datasets for FAIR Gene–Environment Research](https://www.denbi.de/de-nbi-events/2140-5th-biohackathon-germany-synthetic-multi-modal-exposome-genome-phenotype-datasets-for-fair-gene-environment-research)
+
+Project leads: Marcel Jentsch (BIH at Charité) and Amy Foreman (EMBL-EBI).
+
+The project aims to create synthetic datasets combining genomic, environmental exposure and phenotype information for studying gene–environment relationships. The goal is to support reproducible research and benchmarking using FAIR (Findable, Accessible, Interoperable and Reusable) data principles.
+
+My current contributions include reviewing synthetic genomic data resources, evaluating a HAPNEST-based population-genetic simulation workflow, and investigating approaches for connecting simulated residential histories with environmental exposure data. I have run baseline analyses and prepared a sensitivity experiment to examine how dispersal assumptions affect simulated population structure. Further analyses and team integration are ongoing.
+
+[Official project description](https://www.denbi.de/de-nbi-events/2140-5th-biohackathon-germany-synthetic-multi-modal-exposome-genome-phenotype-datasets-for-fair-gene-environment-research) · [Event information](https://www.fz-juelich.de/en/ibg/ibg-5/news/5th-biohackathon-germany)
+
+*Status as of 8 December 2026: active project contribution; no final team results or publication claimed.*
 
 ### [Nadir Hackathon II — RareBoost](https://rareboost.ibg.edu.tr/nadir-hackathon-ii-were-competing-for-rare-solutions/) — February 2026
 [Izmir Biomedicine and Genome Center](https://www.ibg.edu.tr/), İzmir, Türkiye · Participant
@@ -48,6 +59,14 @@ Solo browser-based educational game exploring underground biodiversity and soil 
 June–October 2023 · Independent challenge
 
 Computer vision and machine learning for mosquito detection and species classification, with potential applications in vector surveillance. [Code repository](https://github.com/mkromah/AICrowd-Mosquito).
+
+## Upcoming competition preparation
+
+### [European Bioinformatics League 2027](https://eubl.org/editions/2027/) — Team Codexome
+
+Preparing with a teammate for a competition combining biology, computing and applied bioinformatics challenges. The team name has been selected; registration and competition participation are not yet confirmed.
+
+[Competition format](https://eubl.org/competition/) · [Official 2027 edition schedule](https://eubl.org/editions/2027/)
 
 ## Codeathons — shortlisting
 
