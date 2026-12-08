@@ -57,6 +57,16 @@ Undergraduate research at the [Centre for Functional Ecology](https://cfe.uc.pt/
 
 My published scientific writing explores multi-species genomic resources for disease surveillance, sustainable development and natural heritage protection in Liberia. [Published journal article](https://journals.imist.ma/index.php/afrigenomics/article/view/5379).
 
+## Collaborative gene–environment research
+
+### Synthetic multi-modal exposome–genome–phenotype datasets
+
+**5th BioHackathon Germany · December 2026 · Ongoing team project**
+
+Exploring how synthetic population-genetic data and simulated residential histories can be integrated with environmental exposures to support gene–environment research. My contributions include reviewing genomic simulation resources, running baseline assessments and preparing sensitivity analyses of population dispersal. The project is ongoing; final findings have not yet been established.
+
+[Official project description](https://www.denbi.de/de-nbi-events/2140-5th-biohackathon-germany-synthetic-multi-modal-exposome-genome-phenotype-datasets-for-fair-gene-environment-research) · [Hackathon participation](/projects/)
+
 ## Research training and applied genomics projects
 
 ### Clinical whole-genome sequencing: CFTR variant analysis
