@@ -35,7 +35,10 @@ See [Education](/education/) for undergraduate coursework and academic backgroun
 ### 2026
 
 - MSc thesis proposal accepted — [Çukurova University](https://www.cu.edu.tr/en/).
-- Founded [BioHelixNode Research Laboratory](/outreach/) and the [Bioinformatics & Computational Biology Club](/outreach/); organized the summer bioinformatics internship.
+- Founded [BioGenivo Life Sciences](/outreach/#founder--biogenivo-life-sciences), a new life sciences research and training initiative (December 2026).
+- Contributed to the [5th BioHackathon Germany](/projects/) project on FAIR synthetic gene–environment datasets.
+- Developed [MalariaScope](https://github.com/mkromah/MalariaScope) and initiated [RECODE](https://github.com/mkromah/RECODE) during international student innovation challenges.
+- Founded [BioHelixNode Research Laboratory](/outreach/#founder--biohelixnode-research-laboratory) and the [Bioinformatics & Computational Biology Club](/outreach/); organized the summer bioinformatics internship.
 
 ### 2025 and earlier
 

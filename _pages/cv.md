@@ -30,11 +30,19 @@ Molecular and microbiological laboratory foundation: DNA/RNA extraction, PCR/qPC
 
 Complementary computational experience: genomic and transcriptomic data analysis, Python, R, Bash and reproducible workflows. See [Skills & Methods](/skills/) for details.
 
-## Research and publications
+## Selected research and projects
+
+- MSc thesis on METTL3-associated RNA regulation, viral mimicry and acquired temozolomide resistance in glioblastoma (accepted proposal; ongoing).
+- [Genomic prediction and SHAP interpretation of meropenem resistance in *Klebsiella pneumoniae*](https://github.com/mkromah/klebsiella-meropenem-amr-prediction) — third place, Best Poster Presentation, ACUGEN 2026.
+- [Comparative genomics of histamine-producing *Photobacterium*](https://github.com/mkromah/photobacterium-hdc-genomics) — ongoing research; manuscript in preparation.
+- [MalariaScope](https://github.com/mkromah/MalariaScope) — uncertainty-aware malaria cell-image classification research prototype, AI for Medicine Hackathon 2026.
+- [5th BioHackathon Germany](https://www.denbi.de/de-nbi-events/2140-5th-biohackathon-germany-synthetic-multi-modal-exposome-genome-phenotype-datasets-for-fair-gene-environment-research) — team contribution to synthetic exposome–genome–phenotype datasets and population-genetic simulation.
+- [RECODE](https://github.com/mkromah/RECODE) — GenomeX 2026, RNA editing and human genetic variant interpretation (in development).
+
 See [Research Projects](/research/) and [Publications](/publications/).
 
 ## Volunteering, academic service and leadership
-Founder, [BioHelixNode Research Laboratory](/outreach/); founder, [Bioinformatics & Computational Biology Club](/outreach/); volunteer peer reviewer, [Journal of Public Health in Africa](https://publichealthinafrica.org/); founder and president, [Public Health Foundation of Liberia](https://www.linkedin.com/company/phfliberia/).
+Founder, [BioGenivo Life Sciences](/outreach/#founder--biogenivo-life-sciences) (December 2026–present); founder, [BioHelixNode Research Laboratory](/outreach/#founder--biohelixnode-research-laboratory) (May 2026–present); founder, [Bioinformatics & Computational Biology Club](/outreach/); volunteer peer reviewer, [Journal of Public Health in Africa](https://publichealthinafrica.org/); founder and president, [Public Health Foundation of Liberia](https://www.linkedin.com/company/phfliberia/).
 
 ## Further information
 [Congresses & Abstracts](/congresses/) · [Conferences](/conferences/) · [Summits](/summits/) · [Hackathons & Competitions](/projects/) · [Training](/training/) · [Awards](/achievements/) · [Volunteering & Leadership](/outreach/) · [Skills](/skills/)

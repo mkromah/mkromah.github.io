@@ -27,6 +27,14 @@ Developing reproducible workflows using [TCGA/UCSC Xena](https://xenabrowser.net
 
 [Project repository](https://github.com/mkromah/gbm-multisource-biomarker-project)
 
+### RECODE: Beyond the DNA Blueprint
+
+**GenomeX 2026 research project · December 2026–present · In development**
+
+Investigating whether endogenous adenosine-to-inosine (A-to-I) RNA editing can modify the predicted coding consequences of disease-associated human genetic variants. The proposed computational workflow integrates RNA-editing annotations, genetic-variant records and transcript information from resources such as [REDIportal](https://rediportal.cloud.ba.infn.it/), [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) and [Ensembl](https://www.ensembl.org/). The project is at the research design and feasibility stage; predicted sequence changes do not establish functional rescue or clinical benefit.
+
+[Research repository and research objectives](https://github.com/mkromah/RECODE) · [Hackathons & Competitions](/projects/)
+
 ## Microbiology, microbial genomics and antimicrobial resistance
 
 ### Genomic prediction of meropenem resistance in Klebsiella pneumoniae
@@ -49,6 +57,14 @@ Public deep-sea microbiome data and metagenomic mining for potential antibiotic 
 
 ## Other biological and public health research
 
+### MalariaScope: uncertainty-aware malaria microscopy image analysis
+
+**AI for Medicine student hackathon research prototype · 2026**
+
+Developed a lightweight MobileNetV3-Small classifier to distinguish parasitized from uninfected cells in cropped blood microscopy images, with uncertain predictions referred for manual review. In a held-out test partition of the [NIH/NLM cell-image dataset](https://lhncbc.nlm.nih.gov/LHC-research/LHC-projects/image-processing/malaria-datasheet.html) (3,805 images from 31 patients), cell-level sensitivity was 95.94%, specificity 96.62% and AUROC 0.9919; the review policy referred 21.60% of images. This is a research prototype, not a clinically validated malaria diagnostic system.
+
+[Research code](https://github.com/mkromah/MalariaScope) · [Evaluation and limitations](https://github.com/mkromah/MalariaScope/blob/main/docs/RESULTS.md) · [Hackathon project](/projects/)
+
 ### Ecological and environmental research
 
 Undergraduate research at the [Centre for Functional Ecology](https://cfe.uc.pt/), [University of Coimbra](https://www.uc.pt/en/), investigating land-use impacts on biodiversity and plant communities through field sampling and ecological data analysis.
@@ -61,9 +77,9 @@ My published scientific writing explores multi-species genomic resources for dis
 
 ### Synthetic multi-modal exposome–genome–phenotype datasets
 
-**5th BioHackathon Germany · December 2026 · Ongoing team project**
+**5th BioHackathon Germany · 7–11 December 2026 · Collaborative project**
 
-Exploring how synthetic population-genetic data and simulated residential histories can be integrated with environmental exposures to support gene–environment research. My contributions include reviewing genomic simulation resources, running baseline assessments and preparing sensitivity analyses of population dispersal. The project is ongoing; final findings have not yet been established.
+Explored how synthetic population-genetic data and simulated residential histories can be integrated with environmental exposures to support gene–environment research. My contributions included reviewing genomic simulation resources, building a baseline forward population-genetic simulation using [SLiM](https://messerlab.org/slim/), assessing population structure and testing sensitivity to geographic dispersal assumptions. The simulation work supports the team's FAIR synthetic data objectives. Further team integration and publication status remain to be confirmed.
 
 [Official project description](https://www.denbi.de/de-nbi-events/2140-5th-biohackathon-germany-synthetic-multi-modal-exposome-genome-phenotype-datasets-for-fair-gene-environment-research) · [Hackathon participation](/projects/)
 

@@ -25,12 +25,14 @@ My training includes a foundation in molecular and microbiological laboratory me
 - Microbiology, microbial genomics and antimicrobial resistance
 - Integrative experimental and computational approaches to biological research
 
-Beyond the laboratory, I am committed to scientific education, public health awareness and capacity building. I founded [BioHelixNode Research Laboratory](/outreach/#founder--biohelixnode-research-laboratory) and the [Public Health Foundation of Liberia](https://www.linkedin.com/company/phfliberia/) and contribute to student communities, peer learning and academic service.
+Beyond the laboratory, I am committed to scientific education, public health awareness and capacity building. I founded [BioGenivo Life Sciences](/outreach/#founder--biogenivo-life-sciences), a new Liberia-focused initiative bringing life sciences research, practical education and innovation together. I also founded [BioHelixNode Research Laboratory](/outreach/#founder--biohelixnode-research-laboratory) and the [Public Health Foundation of Liberia](https://www.linkedin.com/company/phfliberia/), and contribute to student communities, peer learning and academic service.
 
 ## Recent academic activity
 
-- **December 2026:** Contributing to the [5th BioHackathon Germany](/projects/) project on synthetic genome, exposome and phenotype datasets, exploring population-genetic simulation and gene–environment research.
-- **November 2026:** Developed [MalariaScope](https://github.com/mkromah/MalariaScope), a microscopy-based malaria cell-image classification research prototype, and [TerraBiome](https://mkromah.itch.io/terrabiome), an educational game about soil biodiversity.
+- **December 2026:** Established [BioGenivo Life Sciences](/outreach/#founder--biogenivo-life-sciences), with a research and scientific education mission.
+- **December 2026:** Developing [RECODE: Beyond the DNA Blueprint](https://github.com/mkromah/RECODE), a GenomeX research project investigating A-to-I RNA editing and the interpretation of human genetic variants.
+- **December 2026:** Participated in the [5th BioHackathon Germany](/projects/) as a contributor to synthetic genome, exposome and phenotype datasets, focusing on population-genetic simulation and gene–environment research.
+- **November–December 2026:** Developed [MalariaScope](https://github.com/mkromah/MalariaScope), a microscopy-based malaria cell-image classification research prototype, and [TerraBiome](https://mkromah.itch.io/terrabiome), an educational game about soil biodiversity.
 
 [More hackathons and competitions](/projects/).
 

@@ -42,4 +42,8 @@ Field sampling, ecological metadata collection and analysis of land-use effects 
 
 Literature review, scientific research and reporting activities.
 
-See also [Volunteering & Leadership](/outreach/) and [Technical Skills](/skills/).
+## Research entrepreneurship and capacity building
+
+Alongside my academic research appointments, I founded [BioGenivo Life Sciences](/outreach/#founder--biogenivo-life-sciences) in December 2026 and [BioHelixNode Research Laboratory](/outreach/#founder--biohelixnode-research-laboratory) in May 2026. See [Volunteering & Leadership](/outreach/) for details of these research education and capacity-building initiatives.
+
+See also [Technical Skills](/skills/).

@@ -11,6 +11,14 @@ A record of collaborative scientific challenges, competitions and interdisciplin
 
 ## Hackathons
 
+### GenomeX 2026: Decoding the Blueprint of Life — December 2026
+
+**Project: [RECODE — Beyond the DNA Blueprint](https://github.com/mkromah/RECODE) · In development.**
+
+A computational genomics research project examining how endogenous A-to-I RNA editing might alter the predicted coding consequences of disease-associated human genetic variants. The proposed workflow integrates public RNA editing, variant and transcript annotations with reproducible sequence analysis. The project is in development and no final results or competition award are claimed.
+
+[Project repository](https://github.com/mkromah/RECODE) · [Research Projects](/research/)
+
 ### [AI for Medicine: A Global Student Hackathon on the Future of Care](https://ai-for-medicine.devpost.com/) — 2026
 
 Online international student hackathon hosted by the Open Health AI Collective. The challenge focuses on evidence-based AI applications that address healthcare needs, with an emphasis on evaluation, reproducibility, clinical relevance and transparent limitations.
@@ -27,7 +35,7 @@ Using the [NIH/NLM malaria cell image dataset](https://lhncbc.nlm.nih.gov/LHC-re
 
 ### [5th BioHackathon Germany](https://www.denbi.de/de-nbi-events/2051-5th-biohackathon-germany) — 7–11 December 2026
 
-**Role:** Project team participant · Ongoing collaborative research
+**Role:** Project team contributor · Collaborative research
 
 **Project:** [Synthetic Multi-Modal Exposome–Genome–Phenotype Datasets for FAIR Gene–Environment Research](https://www.denbi.de/de-nbi-events/2140-5th-biohackathon-germany-synthetic-multi-modal-exposome-genome-phenotype-datasets-for-fair-gene-environment-research)
 
@@ -35,11 +43,11 @@ Project leads: Marcel Jentsch (BIH at Charité) and Amy Foreman (EMBL-EBI).
 
 The project aims to create synthetic datasets combining genomic, environmental exposure and phenotype information for studying gene–environment relationships. The goal is to support reproducible research and benchmarking using FAIR (Findable, Accessible, Interoperable and Reusable) data principles.
 
-My current contributions include reviewing synthetic genomic data resources, evaluating a HAPNEST-based population-genetic simulation workflow, and investigating approaches for connecting simulated residential histories with environmental exposure data. I have run baseline analyses and prepared a sensitivity experiment to examine how dispersal assumptions affect simulated population structure. Further analyses and team integration are ongoing.
+My contributions included reviewing synthetic genomic data resources, evaluating population-genetic simulation approaches (including HAPNEST and [SLiM](https://messerlab.org/slim/)), running baseline simulations and carrying out a sensitivity experiment to examine how geographic dispersal assumptions affect simulated population structure. I explored approaches for connecting simulated residential histories with environmental exposure data. The work provides a basis for further team integration.
 
 [Official project description](https://www.denbi.de/de-nbi-events/2140-5th-biohackathon-germany-synthetic-multi-modal-exposome-genome-phenotype-datasets-for-fair-gene-environment-research) · [Event information](https://www.fz-juelich.de/en/ibg/ibg-5/news/5th-biohackathon-germany)
 
-*Status as of 8 December 2026: active project contribution; no final team results or publication claimed.*
+*The event took place on 7–11 December 2026. Final team results, publication and DOI status are not yet confirmed.*
 
 ### [Nadir Hackathon II — RareBoost](https://rareboost.ibg.edu.tr/nadir-hackathon-ii-were-competing-for-rare-solutions/) — February 2026
 [Izmir Biomedicine and Genome Center](https://www.ibg.edu.tr/), İzmir, Türkiye · Participant
@@ -64,7 +72,7 @@ Computer vision and machine learning for mosquito detection and species classifi
 
 ### [European Bioinformatics League 2027](https://eubl.org/editions/2027/) — Team Codexome
 
-Preparing with a teammate for a competition combining biology, computing and applied bioinformatics challenges. The team name has been selected; registration and competition participation are not yet confirmed.
+Preparing with a teammate for a competition combining biology, computing and applied bioinformatics challenges, including collaborative practice in applied biological and computational problem-solving. Official competition participation and results are not yet recorded.
 
 [Competition format](https://eubl.org/competition/) · [Official 2027 edition schedule](https://eubl.org/editions/2027/)
 

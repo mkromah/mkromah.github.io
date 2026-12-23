@@ -7,6 +7,13 @@ author_profile: true
 
 ## Scientific leadership
 
+### Founder — BioGenivo Life Sciences
+December 2026–present · Liberia-focused initiative
+
+BioGenivo Life Sciences is a newly established initiative focused on advancing life sciences through education, research and innovation. Its intended scope brings together biological research, biotechnology, applied genomics and practical scientific training, with an emphasis on strengthening research capacity and creating accessible learning opportunities.
+
+The planned **BioGenivo Institute of Life Sciences (BILS)** is its professional education and training arm, designed around skill-based learning and practical scientific development. A research laboratory component is also in development, with the aim of supporting collaborative research and locally relevant biological investigations.
+
 ### Founder — BioHelixNode Research Laboratory
 May 2026–present · Liberia / remote
 
