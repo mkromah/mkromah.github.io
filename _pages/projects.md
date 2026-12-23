@@ -58,6 +58,15 @@ Organized by the RareBoost ERA-Chair project in connection with Rare Diseases Da
 
 ## Competitions and game jams
 
+### [European Bioinformatics League (EUBL) — 2027 edition](https://eubl.org/editions/2027/) — Team Codexome
+
+**Role:** Participant · December 2026–present  
+**Team:** Codexome — Musa Al Hassan Kromah and Mona Tigrisi (Iran)
+
+Participating together in an international two-person team competition in bioinformatics and computational biology. The challenge combines biological knowledge, computer science, bioinformatics and collaborative problem-solving. The first round took place online on 21 December 2026; results are pending. Progression to subsequent rounds and rankings will be updated when officially confirmed.
+
+[Competition format](https://eubl.org/competition/) · [Official 2027 edition schedule](https://eubl.org/editions/2027/)
+
 ### [TerraBiome](https://mkromah.itch.io/terrabiome) — [SOILSCAPE Game Jam 2026](https://soilscape.eu/2026/09/02/from-soil-to-games-creativity-takes-root-in-soilscape-hackathons/)
 Solo browser-based educational game exploring underground biodiversity and soil biology. Theme: UNDERGROUND — Design the Invisible.
 
@@ -67,14 +76,6 @@ Solo browser-based educational game exploring underground biodiversity and soil 
 June–October 2023 · Independent challenge
 
 Computer vision and machine learning for mosquito detection and species classification, with potential applications in vector surveillance. [Code repository](https://github.com/mkromah/AICrowd-Mosquito).
-
-## Upcoming competition preparation
-
-### [European Bioinformatics League 2027](https://eubl.org/editions/2027/) — Team Codexome
-
-Preparing with a teammate for a competition combining biology, computing and applied bioinformatics challenges, including collaborative practice in applied biological and computational problem-solving. Official competition participation and results are not yet recorded.
-
-[Competition format](https://eubl.org/competition/) · [Official 2027 edition schedule](https://eubl.org/editions/2027/)
 
 ## Codeathons — shortlisting
 

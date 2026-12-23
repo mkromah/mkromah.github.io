@@ -29,6 +29,7 @@ Beyond the laboratory, I am committed to scientific education, public health awa
 
 ## Recent academic activity
 
+- **December 2026:** Participating in the [European Bioinformatics League 2027](/projects/) with Mona Tigrisi (Iran) as part of **Team Codexome**, applying interdisciplinary biological and computational skills.
 - **December 2026:** Established [BioGenivo Life Sciences](/outreach/#founder--biogenivo-life-sciences), with a research and scientific education mission.
 - **December 2026:** Developing [RECODE: Beyond the DNA Blueprint](https://github.com/mkromah/RECODE), a GenomeX research project investigating A-to-I RNA editing and the interpretation of human genetic variants.
 - **December 2026:** Participated in the [5th BioHackathon Germany](/projects/) as a contributor to synthetic genome, exposome and phenotype datasets, focusing on population-genetic simulation and gene–environment research.

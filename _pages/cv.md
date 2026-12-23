@@ -38,6 +38,7 @@ Complementary computational experience: genomic and transcriptomic data analysis
 - [MalariaScope](https://github.com/mkromah/MalariaScope) — uncertainty-aware malaria cell-image classification research prototype, AI for Medicine Hackathon 2026.
 - [5th BioHackathon Germany](https://www.denbi.de/de-nbi-events/2140-5th-biohackathon-germany-synthetic-multi-modal-exposome-genome-phenotype-datasets-for-fair-gene-environment-research) — team contribution to synthetic exposome–genome–phenotype datasets and population-genetic simulation.
 - [RECODE](https://github.com/mkromah/RECODE) — GenomeX 2026, RNA editing and human genetic variant interpretation (in development).
+- [European Bioinformatics League 2027](https://eubl.org/editions/2027/) — Team Codexome participant alongside Mona Tigrisi (Iran); first-round results pending.
 
 See [Research Projects](/research/) and [Publications](/publications/).
 
