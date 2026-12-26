@@ -23,7 +23,7 @@ The biological question is whether METTL3-associated RNA regulation is linked to
 
 **Independent research · 2026–present**
 
-Developing reproducible workflows using [TCGA/UCSC Xena](https://xenabrowser.net/), [CGGA](http://www.cgga.org.cn/) and [GEO](https://www.ncbi.nlm.nih.gov/geo/) datasets for biomarker exploration, cross-cohort validation, feature ranking and biological interpretation.
+Developing reproducible workflows using [TCGA/UCSC Xena](https://xenabrowser.net/), [CGGA](http://www.cgga.org.cn/) and [GEO](https://www.ncbi.nlm.nih.gov/geo/) datasets for biomarker exploration, cross-cohort validation, feature ranking and biological interpretation. The workflow includes machine-learning model comparison, external cohort validation, interpretable feature ranking, survival analysis and functional enrichment. The manuscript has been shared for preliminary scientific review, and the analysis is being refined in response to feedback. The work is in preparation for publication.
 
 [Project repository](https://github.com/mkromah/gbm-multisource-biomarker-project)
 

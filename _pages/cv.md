@@ -33,6 +33,7 @@ Complementary computational experience: genomic and transcriptomic data analysis
 ## Selected research and projects
 
 - MSc thesis on METTL3-associated RNA regulation, viral mimicry and acquired temozolomide resistance in glioblastoma (accepted proposal; ongoing).
+- [Multi-cohort glioma transcriptomics and biomarker discovery](https://github.com/mkromah/gbm-multisource-biomarker-project) — analysis and manuscript being refined following preliminary scientific feedback.
 - [Genomic prediction and SHAP interpretation of meropenem resistance in *Klebsiella pneumoniae*](https://github.com/mkromah/klebsiella-meropenem-amr-prediction) — third place, Best Poster Presentation, ACUGEN 2026.
 - [Comparative genomics of histamine-producing *Photobacterium*](https://github.com/mkromah/photobacterium-hdc-genomics) — ongoing research; manuscript in preparation.
 - [MalariaScope](https://github.com/mkromah/MalariaScope) — uncertainty-aware malaria cell-image classification research prototype, AI for Medicine Hackathon 2026.
@@ -43,7 +44,10 @@ Complementary computational experience: genomic and transcriptomic data analysis
 See [Research Projects](/research/) and [Publications](/publications/).
 
 ## Volunteering, academic service and leadership
-Founder, [BioGenivo Life Sciences](/outreach/#founder--biogenivo-life-sciences) (December 2026–present); founder, [BioHelixNode Research Laboratory](/outreach/#founder--biohelixnode-research-laboratory) (May 2026–present); founder, [Bioinformatics & Computational Biology Club](/outreach/); volunteer peer reviewer, [Journal of Public Health in Africa](https://publichealthinafrica.org/); founder and president, [Public Health Foundation of Liberia](https://www.linkedin.com/company/phfliberia/).
+- Founder, [BioGenivo Life Sciences](https://biogenivo.github.io/) (May 2026–present; formerly BioHelixNode Research Laboratory, rebranded December 2026). Organized the 2026 summer bioinformatics internship and established [BioGenivo Institute](https://biogenivo.github.io/institute/), including its first scholarship-supported online course in Applied Bioinformatics and Genomics.
+- Founder, [Bioinformatics & Computational Biology Club](/outreach/).
+- Volunteer peer reviewer, [Journal of Public Health in Africa](https://publichealthinafrica.org/).
+- Founder and president, [Public Health Foundation of Liberia](https://www.linkedin.com/company/phfliberia/).
 
 ## Further information
 [Congresses & Abstracts](/congresses/) · [Conferences](/conferences/) · [Summits](/summits/) · [Hackathons & Competitions](/projects/) · [Training](/training/) · [Awards](/achievements/) · [Volunteering & Leadership](/outreach/) · [Skills](/skills/)

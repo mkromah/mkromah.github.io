@@ -7,17 +7,22 @@ author_profile: true
 
 ## Scientific leadership
 
+<span id="founder--biohelixnode-research-laboratory"></span>
+
 ### Founder — BioGenivo Life Sciences
-December 2026–present · Liberia-focused initiative
+May 2026–present · Monrovia, Liberia / remote
 
-BioGenivo Life Sciences is a newly established initiative focused on advancing life sciences through education, research and innovation. Its intended scope brings together biological research, biotechnology, applied genomics and practical scientific training, with an emphasis on strengthening research capacity and creating accessible learning opportunities.
+Founded in May 2026 as BioHelixNode Research Laboratory and rebranded in December 2026 as [BioGenivo Life Sciences](https://biogenivo.github.io/). The scientific organization works across biotechnology, genomics and bioinformatics, with a focus on training young scientists, strengthening research capacity and supporting locally relevant research in Liberia.
 
-The planned **BioGenivo Institute of Life Sciences (BILS)** is its professional education and training arm, designed around skill-based learning and practical scientific development. A research laboratory component is also in development, with the aim of supporting collaborative research and locally relevant biological investigations.
+**Scientific education and training — [BioGenivo Institute](https://biogenivo.github.io/institute/)**
 
-### Founder — BioHelixNode Research Laboratory
-May 2026–present · Liberia / remote
+- Organized the Summer Bioinformatics Internship 2026, an eight-week introductory program for young Liberian scientists covering biological databases, Linux, sequence analysis, Python, genomics, data visualization and team projects. Designed learning materials, assignments and live sessions, with GitHub and classroom-based learning.
+- Organized introductory biotechnology and basic laboratory skills training in May 2026.
+- Established BioGenivo Institute's online learning platform and opened applications in December 2026 for its inaugural course, [Applied Bioinformatics and Genomics](https://biogenivo.github.io/institute/). The beginner-friendly, four-week program combines browser-based Python exercises, DNA and RNA analysis, biological data interpretation and a research brief based on fictional Liberian school-garden datasets. All accepted Liberian learners receive a full-tuition scholarship. Successful completion and project approval lead to a verifiable certificate of completion.
 
-An initiative to support bioinformatics education and research capacity building. Organized the Summer Bioinformatics Internship 2026, an eight-week introductory program for young Liberian scientists covering biological databases, Linux, sequence analysis, Python, genomics, data visualization and team projects. Designed learning materials, assignments and live sessions, with GitHub and classroom-based learning.
+**Research and long-term vision:** Establish a laboratory in Liberia and build partnerships with universities, researchers and clinical research teams to support locally led life sciences studies and mentoring.
+
+[BioGenivo Life Sciences website](https://biogenivo.github.io/) · [BioGenivo Institute and course information](https://biogenivo.github.io/institute/)
 
 ### Founder — Bioinformatics & Computational Biology Club, [Çukurova University](https://www.cu.edu.tr/en/)
 August 2026–present · Adana, Türkiye

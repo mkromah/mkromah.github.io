@@ -44,6 +44,6 @@ Literature review, scientific research and reporting activities.
 
 ## Research entrepreneurship and capacity building
 
-Alongside my academic research appointments, I founded [BioGenivo Life Sciences](/outreach/#founder--biogenivo-life-sciences) in December 2026 and [BioHelixNode Research Laboratory](/outreach/#founder--biohelixnode-research-laboratory) in May 2026. See [Volunteering & Leadership](/outreach/) for details of these research education and capacity-building initiatives.
+Alongside my academic research appointments, I serve as Founder of [BioGenivo Life Sciences](https://biogenivo.github.io/) (May 2026–present), formerly BioHelixNode Research Laboratory and rebranded in December 2026. My work includes developing scientific learning programs, organizing training and research internships, and building accessible biotechnology, genomics and bioinformatics education through [BioGenivo Institute](https://biogenivo.github.io/institute/). See [Volunteering & Leadership](/outreach/#founder--biogenivo-life-sciences) for details.
 
 See also [Technical Skills](/skills/).
